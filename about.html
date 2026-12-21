@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <!-- @head -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f2efeb">
+    <meta name="author" content="Eddino Martino">
+    <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+    <link rel="stylesheet" href="assets/css/site.css">
+    <script>
+      /* Language (saved choice, ?lang=fr, or the browser language) and light / dark mode, before the page shows */
+      (function (d) {
+        var h = d.documentElement, l = null, t = null;
+        try { l = localStorage.getItem("eddino-lang"); t = localStorage.getItem("eddino-theme-v2"); } catch (e) {}
+        var q = location.search.match(/[?&]lang=(en|fr)/);
+        if (q) l = q[1];
+        if (l !== "en" && l !== "fr") l = (navigator.language || "").toLowerCase().indexOf("fr") === 0 ? "fr" : "en";
+        h.lang = l;
+        h.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+        h.className += " js";
+        /* Load the main fonts early (online only: browsers refuse this when the page is opened from a folder) */
+        if (/^https?:$/.test(location.protocol)) ["bricolage-display", "dm-serif-display-normal", "poppins-400"].forEach(function (f) {
+          var k = d.createElement("link"); k.rel = "preload"; k.as = "font"; k.type = "font/woff2"; k.crossOrigin = "anonymous";
+          k.href = "assets/fonts/" + f + ".woff2"; d.head.appendChild(k);
+        });
+        if (l !== "en") {
+          h.className += " i18n-wait";
+          setTimeout(function () { h.classList.remove("i18n-wait"); }, 1500);
+        }
+      })(document);
+    </script>
+    <!-- ga --><!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WNPLGX0RPK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-WNPLGX0RPK');
+    </script><!-- /ga -->
+    <!-- /@head -->
+    <title data-i18n="meta.about.title">About | Eddino Creative Lab</title>
+    <meta name="description" data-i18n-attr="content:meta.about.description" content="Eddino Creative Lab is a creative studio led by Eddino Martino in Madagascar: video editing, motion design, branding and digital presence for brands and creators.">
+    <link rel="canonical" href="https://www.eddinocreativelab.com/about.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Eddino Creative Lab">
+    <meta property="og:title" data-i18n-attr="content:meta.about.title" content="About | Eddino Creative Lab">
+    <meta property="og:description" data-i18n-attr="content:meta.about.description" content="Eddino Creative Lab is a creative studio led by Eddino Martino in Madagascar: video editing, motion design, branding and digital presence for brands and creators.">
+    <meta property="og:url" content="https://www.eddinocreativelab.com/about.html">
+    <meta property="og:image" content="https://www.eddinocreativelab.com/assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+  </head>
+  <body data-page="about">
+    <!-- @header -->
+    <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+    <div class="bg-blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+    <canvas id="water" aria-hidden="true"></canvas>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="cursor" aria-hidden="true"><i class="cursor-ring"></i><i class="cursor-dot"></i><span class="cursor-label">Eddino Martino</span></div>
+    <header class="nav glass" id="nav">
+      <a href="index.html" class="brand" data-magnetic data-i18n-attr="aria-label:nav.homeLabel" aria-label="Eddino Creative Lab, home page">
+        <img src="assets/img/mark.svg" alt="" width="34" height="34">
+        <span class="brand-text">Eddino <em>Creative Lab</em></span>
+      </a>
+      <nav class="nav-links" data-i18n-attr="aria-label:nav.main" aria-label="Main menu">
+        <span class="nav-pill" aria-hidden="true"></span>
+        <a href="index.html" data-route="home" data-i18n="nav.home">Home</a>
+        <a href="about.html" data-route="about" data-i18n="nav.about">About</a>
+        <a href="services.html" data-route="services" data-i18n="nav.services">Services</a>
+        <a href="work.html" data-route="work" data-i18n="nav.work">Work</a>
+        <a href="blog.html" data-route="blog" data-i18n="nav.blog">Blog</a>
+        <a href="contact.html" data-route="contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav-tools">
+        <div class="lang-switch" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Language">
+          <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang="fr" lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <button class="theme-toggle" type="button" aria-pressed="false" data-i18n-attr="aria-label:nav.theme" aria-label="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
+    </header>
+    <!-- /@header -->
+
+    <main id="main" class="view" tabindex="-1">
+      <header class="page-head">
+        <span class="tape" data-reveal data-i18n="about.tape">About us</span>
+        <h1 class="display" data-split data-i18n="about.title">Who we are</h1>
+        
+      </header>
+
+      <section class="section">
+        <div class="about-intro">
+          <div class="glass prose" data-reveal>
+            <span class="tape small" data-i18n="about.tape1">1 — Who we are</span>
+            <p class="lead" data-i18n="about.lead">Eddino Creative Lab is a creative studio led by <strong>Eddino Martino</strong>, a digital visual artist with a strong background in video editing, motion design and visual creativity, and a clear eye for what makes a brand memorable.</p>
+            <p data-i18n="about.body">We help brands, creators and businesses get noticed and grow, in English and French. So far we have worked with dozens of creators and brands, producing thousands of projects.</p>
+            <p data-i18n="about.body2">In 2026 we opened a new chapter: video, motion and design now work hand in hand with websites, custom tools and AI-generated content, all built around one question: what result does this brand need?</p>
+            <p class="where" data-i18n="about.where">Based in Madagascar, working with brands and creators everywhere, fully online when needed.</p>
+          </div>
+          <figure class="glass portrait-frame" data-tilt="2" data-reveal data-delay="0.15">
+            <div data-3d class="zoom-frame" data-hover-zoom><img data-zoom src="assets/img/eddino-martino.webp" width="800" height="800" alt="Eddino Martino · Founder" data-i18n-attr="alt:about.caption"></div>
+            <figcaption data-i18n="about.caption">Eddino Martino · Founder</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="section">
+        <span class="tape small" data-reveal data-i18n="about.tape2">2 — What makes us different</span>
+        <div class="grid-3 pillars">
+          <article class="card glass tone-gold" data-tilt="5" data-reveal data-delay="0.00">
+            <div class="card-top"><div class="icon-bubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="3"/><path d="M17 10l5-3v10l-5-3z"/></svg></div></div>
+            <h3 data-i18n="about.pillars.0.title">Video and motion at the core</h3>
+            <p data-i18n="about.pillars.0.text">Editing and animation are our first craft. We know what makes people stop, watch and remember.</p>
+          </article>
+          <article class="card glass tone-teal" data-tilt="5" data-reveal data-delay="0.10">
+            <div class="card-top"><div class="icon-bubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h11l-3-3M20 17H9l3 3"/></svg></div></div>
+            <h3 data-i18n="about.pillars.1.title">Flexible by design</h3>
+            <p data-i18n="about.pillars.1.text">We adapt to each client's goals, budget and timeline, from the first brief to the final delivery.</p>
+          </article>
+          <article class="card glass tone-purple" data-tilt="5" data-reveal data-delay="0.20">
+            <div class="card-top"><div class="icon-bubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></div></div>
+            <h3 data-i18n="about.pillars.2.title">Results over decoration</h3>
+            <p data-i18n="about.pillars.2.text">Every piece is made to be understood at a glance, remembered long after, and to move your numbers.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="glass quote" data-reveal>
+          <p class="display" data-i18n="about.quote">By bringing <em>video</em>, <em>design</em> and <em>digital presence</em> together, we help brands <em>stand out naturally</em> in a fast-moving digital world.</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="glass note" data-reveal>
+          <span class="tape small" data-i18n="about.noteTape">A note from Eddino</span>
+          <p data-i18n="about.note">I started as a digital visual artist: editing, design, motion. Over the years I saw the same thing again and again: brands with good products that nobody noticed. Great video and design change that. That's why I built Eddino Creative Lab: one studio that thinks about your results first, then uses every tool, from a pencil to 3D and AI, to get there.</p>
+          <p class="note-sign" data-i18n="about.noteSign">Eddino Martino, founder</p>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="cta glass" data-tilt="3" data-reveal>
+          <div class="cta-copy">
+            <h2 class="display" data-i18n="home.ctaTitle">Let's make your brand <em>stand out</em>, naturally.</h2>
+            <a class="btn" href="contact.html" data-magnetic><span data-i18n="home.ctaButton">Get in touch</span> <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- @footer -->
+    <footer class="footer glass">
+      <div class="footer-col">
+        <span data-i18n="footer.rights">© 2026 Eddino Creative Lab. All rights reserved.</span>
+        <span class="footer-mark" data-i18n="footer.mark">Brands that stand out, naturally.</span>
+        <a class="footer-privacy" href="privacy.html" data-i18n="footer.privacy">Privacy</a>
+      </div>
+      <nav class="footer-col" data-i18n-attr="aria-label:footer.explore" aria-label="Explore">
+        <span class="footer-label" data-i18n="footer.explore">Explore</span>
+        <a href="about.html" data-i18n="nav.about">About</a>
+        <a href="services.html" data-i18n="nav.services">Services</a>
+        <a href="work.html" data-i18n="nav.work">Work</a>
+        <a href="blog.html" data-i18n="nav.blog">Blog</a>
+        <a href="contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="footer-col">
+        <span class="footer-label" data-i18n="footer.studio">Studio</span>
+        <span data-i18n="footer.studioText">Video, motion and design for brands that want to be remembered. Based in Madagascar, working everywhere.</span>
+        <a href="mailto:contact@eddinocreativelab.com" data-mail data-mail-text>contact@eddinocreativelab.com</a>
+        <a href="https://wa.me/261340222673" data-wa target="_blank" rel="noopener">WhatsApp <span data-wa-text>+261 34 02 226 73</span></a>
+      </div>
+      <div class="footer-col">
+        <span class="footer-label" data-i18n="footer.follow">Follow us</span>
+        <div class="socials">
+          <a href="https://www.instagram.com/eddinocreativelab" data-social="instagram" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm5.3-3.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/share/1HWiMgXNT6/" data-social="facebook" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 0 0-1.7 21.9v-7.7H7.5V12h2.8V9.6c0-2.8 1.6-4.3 4.2-4.3 1.2 0 2.5.2 2.5.2v2.8h-1.4c-1.4 0-1.8.9-1.8 1.8V12h3.1l-.5 3.2h-2.6v7.7A11 11 0 0 0 12 1z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/eddinocreativelab/" data-social="linkedin" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zM4 9v11h3.6V9H4zm1.8-5.6a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zM9.5 9v11h3.6v-5.8c0-1.5.3-3 2.2-3s1.9 1.8 1.9 3.1V20h3.6v-6.4c0-3.2-.7-5.6-4.4-5.6-1.8 0-3 1-3.5 1.9V9H9.5z"/></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <!-- /@footer -->
+    <!-- @scripts -->
+    <script src="config.js"></script>
+    <script src="content.js"></script>
+    <script src="blog/posts.js"></script>
+    <script src="assets/js/site.js"></script>
+    <!-- /@scripts -->
+  </body>
+</html>
