@@ -17,7 +17,7 @@ window.EDDINO_CONTENT = {
     "meta": {
       "home": {
         "title": "Eddino Creative Lab | Video editing, motion design and branding that get results",
-        "description": "Video editing, motion design, 3D, branding, websites and AI-generated content in one creative studio. We help brands stand out and get results. Based in Madagascar, working worldwide in English and French."
+        "description": "An AI-driven creative studio: video editing, motion design, 3D, branding, websites and AI-generated content. We help brands stand out and get results. Based in Madagascar, working worldwide in English and French."
       },
       "services": {
         "title": "Services | Eddino Creative Lab",
@@ -138,9 +138,9 @@ window.EDDINO_CONTENT = {
       "processTitle": "How a project <em>runs</em>."
     },
     "home": {
-      "eyebrow": "Video editing · Motion design · Branding · Web · AI content",
+      "eyebrow": "AI-driven creative studio · Video · Motion · Brand · Web",
       "title": "We make brands <em>impossible</em><br>to scroll past.",
-      "lead": "Eddino Creative Lab is a creative studio led by Eddino Martino. Video editing and motion design are our first craft. Around them we build brand identities, websites and, when it helps, AI-generated content, so your brand gets noticed, remembered and chosen.",
+      "lead": "Eddino Creative Lab is an AI-driven creative studio led by Eddino Martino. Video editing and motion design are our first craft. AI-driven tools help us move faster, test more ideas and take one idea into every format, so your brand gets noticed, remembered and chosen.",
       "cta2": "Watch our brand film",
       "whatTape": "What we do",
       "whatTitle": "One studio for every visual your brand needs.",
@@ -173,6 +173,35 @@ window.EDDINO_CONTENT = {
           { "from": "Hours lost on repetitive tasks", "to": "Tools that give your team time back" }
         ],
         "facts": "So far: dozens of brands and creators, thousands of projects delivered, in English and French."
+      },
+      "aiDriven": {
+        "tape": "AI-driven, human-made",
+        "title": "Creative craft at <em>AI-driven</em> speed.",
+        "text": "Brands now need more content, in more formats, faster than ever. We pair human taste with AI-driven tools at every step: research, scripts, editing, versions and testing. You get work that looks crafted, delivered at the pace social media asks for.",
+        "points": [
+          {
+            "title": "Faster delivery",
+            "text": "AI takes the repetitive work, so your edits and visuals reach you sooner."
+          },
+          {
+            "title": "More ideas tested",
+            "text": "Several hooks, cuts and visuals for each idea, to find what your audience responds to."
+          },
+          {
+            "title": "Every format covered",
+            "text": "One idea turned into every size, length and language your channels need."
+          }
+        ],
+        "marquee": [
+          "Video editing",
+          "Motion design",
+          "3D",
+          "Brand identity",
+          "Websites",
+          "AI-driven content",
+          "Creative automation",
+          "Ads that convert"
+        ]
       },
       "ai": {
         "tape": "When you need more, faster",
@@ -411,7 +440,7 @@ window.EDDINO_CONTENT = {
     "meta": {
       "home": {
         "title": "Eddino Creative Lab | Montage vidéo, motion design et image de marque qui donnent des résultats",
-        "description": "Montage vidéo, motion design, 3D, identité de marque, sites web et contenus générés par IA dans un seul studio créatif. Nous aidons les marques à se démarquer et à obtenir des résultats. Basés à Madagascar, nous travaillons partout, en français et en anglais."
+        "description": "Un studio créatif boosté par l'IA : montage vidéo, motion design, 3D, identité de marque, sites web et contenus générés par IA. Nous aidons les marques à se démarquer et à obtenir des résultats. Basés à Madagascar, nous travaillons partout, en français et en anglais."
       },
       "services": {
         "title": "Services | Eddino Creative Lab",
@@ -532,9 +561,9 @@ window.EDDINO_CONTENT = {
       "processTitle": "Comment se déroule <em>un projet</em>."
     },
     "home": {
-      "eyebrow": "Montage vidéo · Motion design · Identité · Web · Contenus IA",
+      "eyebrow": "Studio créatif boosté par l'IA · Vidéo · Motion · Marque · Web",
       "title": "Nous rendons les marques <em>impossibles</em><br>à ignorer.",
-      "lead": "Eddino Creative Lab est un studio créatif dirigé par Eddino Martino. Le montage vidéo et le motion design sont notre premier savoir-faire. Autour, nous construisons des identités de marque, des sites web et, quand c'est utile, des contenus générés par IA, pour que votre marque soit vue, retenue et choisie.",
+      "lead": "Eddino Creative Lab est un studio créatif boosté par l'IA, dirigé par Eddino Martino. Le montage vidéo et le motion design sont notre premier savoir-faire. Des outils d'IA nous aident à aller plus vite, à tester plus d'idées et à décliner une idée dans tous les formats, pour que votre marque soit vue, retenue et choisie.",
       "cta2": "Voir notre film de marque",
       "whatTape": "Ce que nous faisons",
       "whatTitle": "Un seul studio pour tous les visuels dont votre marque a besoin.",
@@ -567,6 +596,35 @@ window.EDDINO_CONTENT = {
           { "from": "Des heures perdues sur des tâches répétitives", "to": "Des outils qui rendent du temps à votre équipe" }
         ],
         "facts": "À ce jour : des dizaines de marques et de créateurs, des milliers de projets livrés, en français et en anglais."
+      },
+      "aiDriven": {
+        "tape": "Boosté par l'IA, fait par des humains",
+        "title": "Le savoir-faire créatif, à la vitesse de <em>l'IA</em>.",
+        "text": "Les marques ont besoin de plus de contenus, dans plus de formats, plus vite que jamais. Nous associons le goût humain à des outils d'IA à chaque étape : la recherche, les scripts, le montage, les déclinaisons et les tests. Vous obtenez un travail soigné, livré au rythme des réseaux sociaux.",
+        "points": [
+          {
+            "title": "Livraison plus rapide",
+            "text": "L'IA prend en charge les tâches répétitives, pour que vos montages et visuels arrivent plus tôt."
+          },
+          {
+            "title": "Plus d'idées testées",
+            "text": "Plusieurs accroches, montages et visuels pour chaque idée, pour trouver ce qui parle à votre audience."
+          },
+          {
+            "title": "Tous les formats couverts",
+            "text": "Une idée déclinée dans chaque taille, durée et langue dont vos canaux ont besoin."
+          }
+        ],
+        "marquee": [
+          "Montage vidéo",
+          "Motion design",
+          "3D",
+          "Identité de marque",
+          "Sites web",
+          "Contenus boostés par l'IA",
+          "Automatisation créative",
+          "Publicités qui convertissent"
+        ]
       },
       "ai": {
         "tape": "Quand il faut plus, plus vite",
