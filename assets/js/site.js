@@ -50,10 +50,38 @@
     return scripts[src];
   }
 
+  /* ---------- clean addresses (/about, not /about.html) ---------- */
+  var FILE = location.protocol === "file:";
+  // Address of a page: "about" online, "about.html" when the site is opened from the folder
+  function pageUrl(name) {
+    if (name === "index") return FILE ? "index.html" : "";
+    if (name === "blog") return FILE ? "blog/index.html" : "blog/";
+    return name + (FILE ? ".html" : "");
+  }
+  // Opened from the folder: links are written without .html, so add it back when one is clicked
+  function fileHref(h) {
+    var m = h.match(/^([^?#]*)([?#].*)?$/), path = m[1], rest = m[2] || "";
+    if (!path || /\/$/.test(path) || path === ".") return path.replace(/\.$/, "") + "index.html" + rest;
+    if (/\/[^\/.]+$|^[^\/.]+$/.test(path)) return path + ".html" + rest;
+    return h;
+  }
+  if (FILE) D.addEventListener("click", function (e) {
+    var a = e.target.closest ? e.target.closest("a[href]") : null;
+    if (!a) return;
+    var h = a.getAttribute("href");
+    if (!h || /^(mailto:|tel:|https?:|#|javascript:)/.test(h)) return;
+    var fixed = fileHref(h.replace(/^file:\/\//, "")), abs = /^file:/.test(h);
+    a.setAttribute("href", abs ? "file://" + fixed : fixed);
+  }, true);
+  // Online: show /about instead of /about.html in the address bar
+  if (!FILE && /\.html$/.test(location.pathname) && W.history && history.replaceState) {
+    history.replaceState(history.state, "", location.pathname.replace(/(^|\/)index\.html$/, "$1").replace(/\.html$/, "") + location.search + location.hash);
+  }
+
   /* ---------- old links (#/about ...) from the previous site ---------- */
   (function () {
     var m = location.hash.match(/^#\/(about|services|contact|presentation|blog)\/?$/);
-    if (m) location.replace(ROOT + { about: "about.html", services: "services.html", contact: "contact.html", presentation: "work.html", blog: "blog.html" }[m[1]]);
+    if (m) location.replace(ROOT + pageUrl({ about: "about", services: "services", contact: "contact", presentation: "work", blog: "blog" }[m[1]]));
   })();
 
   /* ---------- settings from config.js ---------- */
@@ -537,7 +565,7 @@
         if (animate && !REDUCE) { void out.offsetWidth; out.classList.add("is-animated"); }
         out.innerHTML = '<div class="sheet-head"><p class="sheet-for">' + esc(L.planFor) + '</p><p class="sheet-title">' + esc(s.name) + "<br><span>" + esc(g.name) + "</span></p></div>" +
           '<dl class="sheet-rows">' + rows.map(function (r, i) { return '<div class="sheet-row" style="--i:' + i + '"><dt>' + esc(L.rows[r[0]]) + "</dt><dd>" + esc(r[1]) + "</dd></div>"; }).join("") + "</dl>" +
-          '<div class="sheet-foot"><p>' + esc(L.note) + '</p><a class="btn" href="' + ROOT + 'contact.html" data-magnetic>' + esc(L.cta) + " " + ARROW + "</a></div>";
+          '<div class="sheet-foot"><p>' + esc(L.note) + '</p><a class="btn" href="' + ROOT + pageUrl("contact") + '" data-magnetic>' + esc(L.cta) + " " + ARROW + "</a></div>";
         bindMagnetic(out); bindRipple(out);
       }
       function render() {
@@ -616,7 +644,7 @@
         if (!posts.length) { list.innerHTML = '<div class="glass blog-empty"><p>' + esc(t("blog.empty")) + "</p></div>"; return; }
         list.innerHTML = posts.map(function (p, i) {
           var cat = pick(p.category);
-          return '<a class="card glass post-card" href="' + ROOT + esc(p.file) + '" data-tilt="4" data-reveal data-delay="' + (i * 0.08).toFixed(2) + '">' +
+          return '<a class="card glass post-card" href="' + ROOT + esc(p.file) + (FILE ? ".html" : "") + '" data-tilt="4" data-reveal data-delay="' + (i * 0.08).toFixed(2) + '">' +
             (cat ? '<span class="work-tag">' + esc(cat) + "</span>" : "") + "<h3>" + esc(pick(p.title)) + "</h3><p>" + esc(pick(p.description)) + "</p>" +
             '<span class="post-meta">' + esc(formatDate(p.date)) + " · " + p.minutes + " " + esc(t("blog.minutes")) + '</span><span class="link-arrow">' + esc(t("blog.readMore")) + " " + ARROW + "</span></a>";
         }).join("");
@@ -713,7 +741,7 @@
     try { u = new URL(a.getAttribute("href"), location.href); } catch (err) { return; }
     var samePage = u.origin === location.origin && u.pathname === location.pathname && u.search === location.search;
     if (samePage && u.hash) { if (scrollToHash(u.hash, true)) { e.preventDefault(); history.replaceState({}, "", u.hash); } return; }
-    if (!CAN_ROUTE || u.origin !== location.origin || !/(\.html|\/)$/.test(u.pathname)) return;
+    if (!CAN_ROUTE || u.origin !== location.origin || !/(\.html|\/|\/[^\/.]+)$/.test(u.pathname)) return;
     e.preventDefault();
     if (samePage) { W.scrollTo({ top: 0, behavior: REDUCE ? "auto" : "smooth" }); return; }
     navigate(u.href, true);
@@ -728,7 +756,7 @@
     if (href.indexOf("mailto:") === 0) track("contact_email_click", { location: where });
     else if (href.indexOf("https://wa.me/") === 0) track("whatsapp_click", { location: where });
     else if (a.hasAttribute("data-social")) track("social_click", { network: a.getAttribute("data-social") });
-    else if (/contact\.html$/.test(href)) track("cta_click", { location: where, label: plain(a.textContent) });
+    else if (/contact(\.html)?(#.*)?$/.test(href)) track("cta_click", { location: where, label: plain(a.textContent) });
   });
 
   /* ---------- start ---------- */

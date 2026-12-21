@@ -44,9 +44,18 @@ work.html         Work (brand film, frames from the film, what we make most,
                   projects, request samples)
 about.html        About (story, founder, values, note)
 contact.html      Contact (form, WhatsApp, email, next steps)
-blog.html         Blog list, articles in blog/posts/
+blog/index.html   Blog list (address /blog/), articles in blog/posts/
 privacy.html      Privacy page
 404.html          "Page not found" (used by most web hosts automatically)
+
+ADDRESSES WITHOUT .html
+-----------------------
+Online, pages have clean addresses: eddinocreativelab.com/about, /services,
+/work, /contact, /blog/ and /blog/posts/article-name. Old addresses ending in
+.html still open and switch to the clean one.
+This works on GitHub Pages and Netlify by itself; .htaccess (Apache hosts such
+as cPanel or Hostinger) and vercel.json (Vercel) do it on those hosts.
+When you open the site from the folder, the links add .html by themselves.
 
 WHERE TO CHANGE THINGS
 ----------------------
