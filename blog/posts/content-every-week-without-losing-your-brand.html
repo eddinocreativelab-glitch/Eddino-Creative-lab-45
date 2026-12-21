@@ -1,0 +1,202 @@
+<!doctype html>
+<!--
+  BLOG POST. To write a new one, copy blog/_template.html (see the steps inside it).
+-->
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <!-- @head -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f2efeb">
+    <meta name="author" content="Eddino Martino">
+    <link rel="icon" href="../../assets/img/mark.svg" type="image/svg+xml">
+    <link rel="icon" href="../../assets/img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="../../assets/img/apple-touch-icon.png">
+    <link rel="stylesheet" href="../../assets/css/site.css">
+    <script>
+      /* Language (saved choice, ?lang=fr, or the browser language) and light / dark mode, before the page shows */
+      (function (d) {
+        var h = d.documentElement, l = null, t = null;
+        try { l = localStorage.getItem("eddino-lang"); t = localStorage.getItem("eddino-theme-v2"); } catch (e) {}
+        var q = location.search.match(/[?&]lang=(en|fr)/);
+        if (q) l = q[1];
+        if (l !== "en" && l !== "fr") l = (navigator.language || "").toLowerCase().indexOf("fr") === 0 ? "fr" : "en";
+        h.lang = l;
+        h.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+        h.className += " js";
+        /* Load the main fonts early (online only: browsers refuse this when the page is opened from a folder) */
+        if (/^https?:$/.test(location.protocol)) ["bricolage-display", "dm-serif-display-normal", "poppins-400"].forEach(function (f) {
+          var k = d.createElement("link"); k.rel = "preload"; k.as = "font"; k.type = "font/woff2"; k.crossOrigin = "anonymous";
+          k.href = "../../assets/fonts/" + f + ".woff2"; d.head.appendChild(k);
+        });
+        if (l !== "en") {
+          h.className += " i18n-wait";
+          setTimeout(function () { h.classList.remove("i18n-wait"); }, 1500);
+        }
+      })(document);
+    </script>
+    <!-- ga --><!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WNPLGX0RPK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-WNPLGX0RPK');
+    </script><!-- /ga -->
+    <!-- /@head -->
+    <meta name="post-title" content="Content every week without losing your brand">
+    <meta name="post-title-fr" content="Du contenu chaque semaine sans perdre votre marque">
+    <meta name="description" content="The more content a brand makes, the easier it is to lose its identity. How a simple system keeps every post recognisably yours, and where AI fits in.">
+    <meta name="description-fr" content="Plus une marque produit de contenus, plus elle risque de perdre son identité. Comment un système simple garde chaque publication fidèle à votre marque, et quelle place pour l'IA.">
+    <meta name="date" content="2026-11-30">
+    <meta name="category" content="Brand">
+    <meta name="category-fr" content="Marque">
+    <meta name="status" content="published">
+    <title>Content every week without losing your brand | Eddino Creative Lab</title>
+    <link rel="canonical" href="https://www.eddinocreativelab.com/blog/posts/content-every-week-without-losing-your-brand.html">
+    <meta property="og:type" content="article">
+    <meta property="og:image" content="https://www.eddinocreativelab.com/assets/img/og-image.jpg">
+  </head>
+  <body data-page="post">
+    <!-- @header -->
+    <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+    <div class="bg-blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+    <canvas id="water" aria-hidden="true"></canvas>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="cursor" aria-hidden="true"><i class="cursor-ring"></i><i class="cursor-dot"></i><span class="cursor-label">Eddino Martino</span></div>
+    <header class="nav glass" id="nav">
+      <a href="../../index.html" class="brand" data-magnetic data-i18n-attr="aria-label:nav.homeLabel" aria-label="Eddino Creative Lab, home page">
+        <img src="../../assets/img/mark.svg" alt="" width="34" height="34">
+        <span class="brand-text">Eddino <em>Creative Lab</em></span>
+      </a>
+      <nav class="nav-links" data-i18n-attr="aria-label:nav.main" aria-label="Main menu">
+        <span class="nav-pill" aria-hidden="true"></span>
+        <a href="../../index.html" data-route="home" data-i18n="nav.home">Home</a>
+        <a href="../../about.html" data-route="about" data-i18n="nav.about">About</a>
+        <a href="../../services.html" data-route="services" data-i18n="nav.services">Services</a>
+        <a href="../../work.html" data-route="work" data-i18n="nav.work">Work</a>
+        <a href="../../blog.html" data-route="blog" data-i18n="nav.blog">Blog</a>
+        <a href="../../contact.html" data-route="contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav-tools">
+        <div class="lang-switch" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Language">
+          <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang="fr" lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <button class="theme-toggle" type="button" aria-pressed="false" data-i18n-attr="aria-label:nav.theme" aria-label="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
+    </header>
+    <!-- /@header -->
+
+    <main id="main" class="view post-view" tabindex="-1">
+      <a class="btn btn--ghost post-back" href="../../blog.html" data-magnetic><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6"/></svg> <span data-i18n="blog.back">Back to the blog</span></a>
+      <article class="glass post-body" data-reveal>
+        <div class="post-lang" lang="en">
+          <span class="tape small" data-post-cat="en">Brand</span>
+          <p class="post-meta" data-post-meta="en">30 November 2026 · 2 min read</p>
+          <h1>Content every week without losing your brand</h1>
+            <p class="lead">Brands are told to post more: more reels, more stories, more ads, on more platforms. But the more content a brand makes, the easier it is to lose its identity along the way.</p>
+
+            <h2>Volume without a system becomes noise</h2>
+            <p>When content is made in a rush, every post ends up a little different: a new font here, a new colour there, a tone that changes depending on who wrote the caption. Each piece looks fine on its own. Together, they don't build a brand anyone can recognise.</p>
+
+            <h2>Build the system once</h2>
+            <p>The answer isn't to post less. It's to decide the rules once, so every new piece is faster to make and recognisably yours.</p>
+            <ul>
+              <li><strong>A short brand guide.</strong> Colours, fonts, logo use and, above all, examples of what's right and what's wrong.</li>
+              <li><strong>A few repeatable formats.</strong> A weekly tip, a product focus, a customer question, a behind-the-scenes moment. Formats make planning easy and teach your audience what to expect.</li>
+              <li><strong>Templates for each platform,</strong> ready to fill with new content.</li>
+              <li><strong>A simple calendar.</strong> What goes out, where and when, a month in advance.</li>
+            </ul>
+
+            <h2>Where AI fits in</h2>
+            <p>With a clear system, AI becomes very useful. It can adapt one visual to every format, place your product in new settings, suggest caption variations or translate content into other languages. Without a system, it only produces more inconsistency, faster. The rules come first, then the tools.</p>
+
+            <h2>Consistency is what people remember</h2>
+            <p>People rarely remember a single post. They remember a feeling, a style and a voice they've seen again and again. Consistency is what turns content into a brand. And once the system exists, posting every week stops feeling like a race.</p>
+        </div>
+        <div class="post-lang" lang="fr">
+          <span class="tape small" data-post-cat="fr">Marque</span>
+          <p class="post-meta" data-post-meta="fr">30 novembre 2026 · 2 min de lecture</p>
+          <h1>Du contenu chaque semaine sans perdre votre marque</h1>
+            <p class="lead">On dit aux marques de publier plus&nbsp;: plus de reels, plus de stories, plus de publicités, sur plus de plateformes. Mais plus une marque produit de contenus, plus elle risque de perdre son identité en chemin.</p>
+
+            <h2>Du volume sans système, c'est du bruit</h2>
+            <p>Quand les contenus sont faits dans l'urgence, chaque publication finit par être un peu différente&nbsp;: une nouvelle police ici, une nouvelle couleur là, un ton qui change selon la personne qui a écrit la légende. Chaque contenu semble correct pris seul. Ensemble, ils ne construisent pas une marque reconnaissable.</p>
+
+            <h2>Construire le système une fois</h2>
+            <p>La solution n'est pas de publier moins. C'est de fixer les règles une bonne fois, pour que chaque nouveau contenu soit plus rapide à créer et immédiatement reconnaissable.</p>
+            <ul>
+              <li><strong>Un guide de marque court.</strong> Couleurs, typographies, usage du logo et surtout des exemples de ce qui est juste et de ce qui ne l'est pas.</li>
+              <li><strong>Quelques formats récurrents.</strong> Un conseil de la semaine, un focus produit, une question client, un moment en coulisses. Les formats facilitent la planification et apprennent à votre public à quoi s'attendre.</li>
+              <li><strong>Des modèles pour chaque plateforme,</strong> prêts à recevoir de nouveaux contenus.</li>
+              <li><strong>Un calendrier simple.</strong> Ce qui sort, où et quand, un mois à l'avance.</li>
+            </ul>
+
+            <h2>La place de l'IA</h2>
+            <p>Avec un système clair, l'IA devient très utile. Elle peut adapter un visuel à tous les formats, placer votre produit dans de nouveaux décors, proposer des variantes de légendes ou traduire vos contenus dans d'autres langues. Sans système, elle ne produit que plus d'incohérence, plus vite. Les règles d'abord, les outils ensuite.</p>
+
+            <h2>La cohérence, c'est ce dont on se souvient</h2>
+            <p>On se souvient rarement d'une seule publication. On se souvient d'une sensation, d'un style et d'une voix vus encore et encore. C'est la cohérence qui transforme des contenus en marque. Et une fois le système en place, publier chaque semaine n'a plus rien d'une course.</p>
+        </div>
+      </article>
+
+      <section class="section">
+        <div class="cta glass" data-tilt="3" data-reveal>
+          <div class="cta-copy">
+            <h2 class="display" data-i18n="blog.ctaTitle">Want this kind of thinking on <em>your brand</em>?</h2>
+            <a class="btn" href="../../contact.html" data-magnetic><span data-i18n="blog.ctaButton">Get in touch</span> <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- @footer -->
+    <footer class="footer glass">
+      <div class="footer-col">
+        <span data-i18n="footer.rights">© 2026 Eddino Creative Lab. All rights reserved.</span>
+        <span class="footer-mark" data-i18n="footer.mark">Brands that stand out, naturally.</span>
+        <a class="footer-privacy" href="../../privacy.html" data-i18n="footer.privacy">Privacy</a>
+      </div>
+      <nav class="footer-col" data-i18n-attr="aria-label:footer.explore" aria-label="Explore">
+        <span class="footer-label" data-i18n="footer.explore">Explore</span>
+        <a href="../../about.html" data-i18n="nav.about">About</a>
+        <a href="../../services.html" data-i18n="nav.services">Services</a>
+        <a href="../../work.html" data-i18n="nav.work">Work</a>
+        <a href="../../blog.html" data-i18n="nav.blog">Blog</a>
+        <a href="../../contact.html" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="footer-col">
+        <span class="footer-label" data-i18n="footer.studio">Studio</span>
+        <span data-i18n="footer.studioText">Video, motion and design for brands that want to be remembered. Based in Madagascar, working everywhere.</span>
+        <a href="mailto:contact@eddinocreativelab.com" data-mail data-mail-text>contact@eddinocreativelab.com</a>
+        <a href="https://wa.me/261340222673" data-wa target="_blank" rel="noopener">WhatsApp <span data-wa-text>+261 34 02 226 73</span></a>
+      </div>
+      <div class="footer-col">
+        <span class="footer-label" data-i18n="footer.follow">Follow us</span>
+        <div class="socials">
+          <a href="https://www.instagram.com/eddinocreativelab" data-social="instagram" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm5.3-3.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/share/1HWiMgXNT6/" data-social="facebook" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 0 0-1.7 21.9v-7.7H7.5V12h2.8V9.6c0-2.8 1.6-4.3 4.2-4.3 1.2 0 2.5.2 2.5.2v2.8h-1.4c-1.4 0-1.8.9-1.8 1.8V12h3.1l-.5 3.2h-2.6v7.7A11 11 0 0 0 12 1z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/eddinocreativelab/" data-social="linkedin" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zM4 9v11h3.6V9H4zm1.8-5.6a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zM9.5 9v11h3.6v-5.8c0-1.5.3-3 2.2-3s1.9 1.8 1.9 3.1V20h3.6v-6.4c0-3.2-.7-5.6-4.4-5.6-1.8 0-3 1-3.5 1.9V9H9.5z"/></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <!-- /@footer -->
+    <!-- @scripts -->
+    <script src="../../config.js"></script>
+    <script src="../../content.js"></script>
+    <script src="../../blog/posts.js"></script>
+    <script src="../../assets/js/site.js"></script>
+    <!-- /@scripts -->
+  </body>
+</html>

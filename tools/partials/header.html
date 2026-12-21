@@ -1,0 +1,31 @@
+<a class="skip-link" href="#main" data-i18n="nav.skip"></a>
+    <div class="bg-blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+    <canvas id="water" aria-hidden="true"></canvas>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="cursor" aria-hidden="true"><i class="cursor-ring"></i><i class="cursor-dot"></i><span class="cursor-label">Eddino Martino</span></div>
+    <header class="nav glass" id="nav">
+      <a href="{{root}}index.html" class="brand" data-magnetic data-i18n-attr="aria-label:nav.homeLabel">
+        <img src="{{root}}assets/img/mark.svg" alt="" width="34" height="34">
+        <span class="brand-text">Eddino <em>Creative Lab</em></span>
+      </a>
+      <nav class="nav-links" data-i18n-attr="aria-label:nav.main">
+        <span class="nav-pill" aria-hidden="true"></span>
+        <a href="{{root}}index.html" data-route="home" data-i18n="nav.home"></a>
+        <a href="{{root}}about.html" data-route="about" data-i18n="nav.about"></a>
+        <a href="{{root}}services.html" data-route="services" data-i18n="nav.services"></a>
+        <a href="{{root}}work.html" data-route="work" data-i18n="nav.work"></a>
+        <a href="{{root}}blog.html" data-route="blog" data-i18n="nav.blog"></a>
+        <a href="{{root}}contact.html" data-route="contact" data-i18n="nav.contact"></a>
+      </nav>
+      <div class="nav-tools">
+        <div class="lang-switch" role="group" data-i18n-attr="aria-label:nav.lang">
+          <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang="fr" lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <button class="theme-toggle" type="button" aria-pressed="false" data-i18n-attr="aria-label:nav.theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
+    </header>

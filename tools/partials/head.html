@@ -1,0 +1,37 @@
+<meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f2efeb">
+    <meta name="author" content="Eddino Martino">
+    <link rel="icon" href="{{root}}assets/img/mark.svg" type="image/svg+xml">
+    <link rel="icon" href="{{root}}assets/img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="{{root}}assets/img/apple-touch-icon.png">
+    <link rel="stylesheet" href="{{root}}assets/css/site.css">
+    <script>
+      /* Language (saved choice, ?lang=fr, or the browser language) and light / dark mode, before the page shows */
+      (function (d) {
+        var h = d.documentElement, l = null, t = null;
+        try { l = localStorage.getItem("eddino-lang"); t = localStorage.getItem("eddino-theme-v2"); } catch (e) {}
+        var q = location.search.match(/[?&]lang=(en|fr)/);
+        if (q) l = q[1];
+        if (l !== "en" && l !== "fr") l = (navigator.language || "").toLowerCase().indexOf("fr") === 0 ? "fr" : "en";
+        h.lang = l;
+        h.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+        h.className += " js";
+        /* Load the main fonts early (online only: browsers refuse this when the page is opened from a folder) */
+        if (/^https?:$/.test(location.protocol)) ["bricolage-display", "dm-serif-display-normal", "poppins-400"].forEach(function (f) {
+          var k = d.createElement("link"); k.rel = "preload"; k.as = "font"; k.type = "font/woff2"; k.crossOrigin = "anonymous";
+          k.href = "{{root}}assets/fonts/" + f + ".woff2"; d.head.appendChild(k);
+        });
+        if (l !== "en") {
+          h.className += " i18n-wait";
+          setTimeout(function () { h.classList.remove("i18n-wait"); }, 1500);
+        }
+      })(document);
+    </script>
+    <!-- ga --><!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{analyticsId}}"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', '{{analyticsId}}');
+    </script><!-- /ga -->

@@ -1,133 +1,161 @@
-EDDINO CREATIVE LAB - WEBSITE (standalone, version 13)
-=======================================================
+EDDINO CREATIVE LAB - WEBSITE 2026
+==================================
 
 HOW TO OPEN
 -----------
-Double-click index.html (or right-click > Open with > your browser).
-No server, no install. Fonts load from Google when you are online.
-The EN / FR switch is in the top bar.
+Double-click index.html. No install, no internet needed (fonts and 3D models are
+inside the folder). The EN / FR switch and the light / dark switch are in the top
+bar. Visitors whose browser is in French get the French version automatically,
+and the site remembers their choices.
 
-FOLDER STRUCTURE
-----------------
-index.html          The page skeleton: top menu, footer, list of scripts.
-                    Edit the menu links or footer links here.
-config.js           SETTINGS: email, WhatsApp number, social links, video path.
-content.js          ALL THE TEXT, English and French (readable, edit freely).
-custom.css          Our layout and style changes (readable). Loaded after app.css.
-pages.js            Presentation page, blog list page, 3D pencil (readable code).
-app.css             Original site styles (minified, do not edit, use custom.css).
-app.js              Site engine: 3D logo, transitions, language, dark mode.
-                    Minified: do not edit. Text lives in content.js.
-model.js            The 3D Eddino logo (embedded). Do not edit.
-pencil-model.js     The 3D pencil "Design with Passion" (embedded, see below).
-brand/              Logo mark, 2026 brand presentation, founder portrait.
-media/              Put the presentation video here (see below).
-blog/               Blog: posts/ (one HTML file per article), _template.html, posts.js.
-tools/              update_blog.py (blog index) and export_pencil_for_web.py (pencil).
-update-blog.bat     Windows: double-click after adding or editing a blog post.
-source/             Original Blender file of the pencil (for future edits).
+WHAT THIS VERSION IS
+--------------------
+The look and the animations of the previous site, rebuilt so it runs smoothly:
+  - Same style: glass cards, DM Serif + Poppins, tape labels, blobs, the cursor
+    with "Eddino Martino", tilt on cards, magnetic buttons, water ripples on
+    click, titles that rise in word by word, smooth page transitions,
+    dark mode.
+  - Same 3D: the purple "e" logo (moves to a different place on each page,
+    reacts to the mouse, bounces when clicked), the 3D pencil, the 3D play
+    button (spins on hover), the purple and gold spheres.
+  - Order of the offer: video editing first, then motion design and 3D, brand
+    identity, websites, custom tools, and AI-generated content last.
+    The brand film is presented as handmade 3D and animation (not AI).
+
+Why it no longer lags:
+  - The 3D models are 8 to 10 times lighter (logo 1.5 MB -> 92 KB,
+    pencil 283 KB -> 65 KB) and load only after the page is ready.
+  - The 3D draws only when something moves, slows down when idle, and stops
+    when you scroll away from the top of the page (the logo fades out).
+  - Phones get still pictures of the 3D objects instead of the live 3D, so
+    they stay fast and the battery is spared.
+  - The heavy effects (blur behind every card, full-page grain blending, the
+    water simulation running all the time) were replaced by lighter versions
+    that look the same.
+  - Real separate pages (better for Google). Old links like
+    eddinocreativelab.com/#/about still land on the right page.
+
+THE PAGES
+---------
+index.html        Home (services, brand film, approach, what changes, brief lab,
+                  AI content, questions)
+services.html     Services (6 services you can open, 3 ways to work, process, FAQ)
+work.html         Work (brand film, frames from the film, what we make most,
+                  projects, request samples)
+about.html        About (story, founder, values, note)
+contact.html      Contact (form, WhatsApp, email, next steps)
+blog.html         Blog list, articles in blog/posts/
+privacy.html      Privacy page
+404.html          "Page not found" (used by most web hosts automatically)
 
 WHERE TO CHANGE THINGS
 ----------------------
-Wording (any page, EN and FR)      content.js
-  Each block is a section: "home", "services", "about", "presentation",
-  "blog", "contact". Change the words between the quotes only.
-  Keep the keys (the words before the colon) and the commas.
-  Tags: <em>word</em> = italic purple, <blur>word</blur> = ghost effect,
-  <br> = line break.
+All the text, English and French ......... content.js
+  Each page has its own block: "home", "services", "work", "about", "contact",
+  "blog", "lab" (the brief lab), "nav", "footer", "common".
+  Change the words between the double quotes only. Keep the quotes and commas.
+  Small tags you may see in the text:
+    <em>..</em>      purple italic words in titles
+    <br>             a line break
+  Save, then refresh the browser: the change is there.
 
-Email, WhatsApp, social links      config.js
-  email: contact@eddinocreativelab.com
-  whatsapp.number: digits only, country code first (261340222673)
-  social.instagram / facebook / linkedin: paste your full page links.
-  An empty or removed link hides that icon.
+Email, WhatsApp, social links, form, Analytics ... config.js
 
-Services and cards                 content.js > services > list
-  Four cards. The cards on the home page all get the same height automatically.
-  Hero title                       content.js > home > title (keep it to two lines)
-  "Let's make your brand stand out" content.js > home > ctaTitle
+Colours, fonts, sizes ...................... assets/css/site.css
+  The colours are at the very top (":root"): purple, gold, teal, ink, paper.
+  Change one value and it changes everywhere. The dark mode colours are at
+  the bottom of the file.
 
-Menu and footer                    index.html (top: nav links; bottom: footer)
+Menu and footer ............................ tools/partials/header.html and footer.html
+  (then run update-site.bat so every page gets the new menu)
 
-Colours and sizes                  custom.css (the top of the file is easy to read)
+Pictures ................................... assets/img/
+The brand film ............................. assets/media/brand-film.mp4 (computer)
+                                             assets/media/brand-film-small.mp4 (phones)
+  To replace the film: export a vertical 9:16 MP4 (H.264 + AAC), keep it under
+  about 3 MB, and use the same file names. The first frame is shown before it
+  plays: assets/img/film-poster.webp.
 
-PRESENTATION PAGE (company video, 9:16)
----------------------------------------
-Video file:   media/presentation-9x16.mp4
-Poster (opt.): media/presentation-poster.jpg
-Change the path in config.js > presentation if you rename the files.
-Format: vertical 9:16 (1080 x 1920 px recommended), MP4 (H.264 video + AAC audio),
-ideally under 100 MB so it starts quickly.
-Until the file is there, the frame shows a "not added yet" note.
-Button text is in content.js > presentation (ctaButton: "Request a sample of our work").
+ADDING PROJECTS TO THE WORK PAGE
+--------------------------------
+content.js > work > projects (in "en" and in "fr"). Each project looks like:
+  {
+    "title": "Project name",
+    "type": "Video ad",
+    "image": "assets/img/work/my-project.webp",
+    "alt": "Short description of the picture",
+    "link": ""
+  }
+Put the picture in assets/img/work/ (square pictures look best, 800 x 800,
+WebP or JPG under 150 KB). "link" can be a page, a video or "" for no link.
+If the list is empty, the "Selected projects" part hides itself.
 
 BLOG
 ----
-Each article is one HTML file in blog/posts/.
+Each article is one file in blog/posts/, with the English and French versions
+inside the same file.
 To add an article:
-  1. Copy blog/_template.html into blog/posts/ and rename it, for example
-     blog/posts/why-consistency-matters.html (lowercase, no spaces).
-  2. In the top part of the file, fill in:
-       <title>          the title shown on the blog list
-       description      a short summary (required)
-       date             YYYY-MM-DD (required)
-       category         optional small label
-       status           "published" (default) or "draft" (hidden)
-  3. Write the article in the <main> part. Keep the structure.
-  4. Windows: double-click update-blog.bat (needs Python, free from python.org,
-     tick "Add python.exe to PATH" during install).
-     Other systems: run  python tools/update_blog.py  in the site folder.
-  The article appears on the Blog page, newest first.
-  Editing or deleting a file works the same way: edit it, or delete it, then run the update.
-  Files starting with "_" are ignored.
-Note: the Blog list is rebuilt by that script because a browser opened from a
-folder cannot read the list of files by itself.
+  1. Copy blog/_template.html into blog/posts/ and rename it,
+     for example blog/posts/why-brand-consistency-matters.html
+  2. Fill in the lines marked REQUIRED at the top (titles, summaries, date).
+  3. Write the article in the English block and in the French block.
+  4. Set status to "published" and double-click update-site.bat.
+The article appears on the Blog page (newest first) and in the sitemap.
 
-3D PENCIL ("Design with Passion")
----------------------------------
-It sits on the right of the "Let's make your brand stand out" box on the home page.
-Moving the mouse over it turns the pencil around its long axis, so the printed text
-can be seen from the side too. The pencil leans toward the cursor as well.
-Settings are in pages.js (initPencil): camera distance and size of the pencil.
-Text sharpness: the body texture is exported at 2048 px (BAKE_SIZE_BODY in the script),
-other parts at 512 px (BAKE_SIZE). The text itself comes from the image placed on the
-pencil in the .blend, which is only 1000 x 432 px. For sharper text, put a higher
-resolution "Design with Passion" image in the .blend, then export again.
-To update it after changing the Blender file:
-  1. Open the .blend in Blender, then open tools/export_pencil_for_web.py
-     in the Scripting tab.
-  2. Set SITE_FOLDER (top of the script) to this site folder.
-  3. Click Run Script. It bakes the colours, then writes pencil-model.js.
-Blender procedural materials cannot be exported directly, which is why the script bakes them.
+UPDATE-SITE.BAT (run it after some changes)
+-------------------------------------------
+Double-click it after you:
+  - add, change or delete a blog article,
+  - change the menu or footer in tools/partials/,
+  - change the Analytics ID, email or WhatsApp in config.js,
+  - change text in content.js (optional: visitors already see it, this copies
+    the English text into the pages for Google).
+It needs Python 3 (free, python.org; tick "Add python.exe to PATH" when you install).
+Running it twice is safe: it only changes what needs changing.
 
-CONTACT PAGE
+THE 3D (only if you change the 3D itself)
+-----------------------------------------
+assets/js/scene3d.js ........ the 3D engine (three.js), already built
+assets/3d/logo-model.js ..... the "e" logo model
+assets/3d/pencil-model.js ... the pencil model
+assets/img/logo-3d.webp, pencil-3d.webp, play-3d.webp ... the pictures phones see
+The source is in tools/3d/ (scene3d.src.js: lights, colours, where the logo sits
+on each page). To rebuild scene3d.js after changing it, in a terminal inside
+tools/3d/:
+  npm install three@0.188.0 esbuild
+  npx esbuild entry.js --bundle --minify --format=iife --target=es2019 --outfile=../../assets/js/scene3d.js
+
+CONTACT FORM
 ------------
-Shows the email, a WhatsApp button (logo + "Chat on WhatsApp", opens your WhatsApp) and the contact form.
-The form sends messages to Formspree (endpoint in contact-form.js, form ID xkjjvdwp).
-Messages arrive in the inbox linked to that Formspree account. Errors are shown to the visitor.
-To change the destination, edit FORMSPREE_ENDPOINT at the top of contact-form.js.
+Messages go to Formspree (form xkjjvdwp), the same as before, and arrive in the
+inbox linked to that Formspree account. Each message includes the name, email,
+brand, the services ticked, the message and the visitor's language.
+Note: the form sends only when the site is online (not when opened from the folder).
 
-GOOGLE ANALYTICS AND SEARCH ENGINES
------------------------------------
-Google Analytics 4: paste your Measurement ID (G-...) in config.js > analytics > measurementId.
-  Leave it empty and no tracking is loaded. analytics.js sends page views for each menu page,
-  email / WhatsApp / social clicks, and contact form messages ("generate_lead").
-Site address: config.js > siteUrl, and the SITE_URL line in tools/update_blog.py
-  (used by the sitemap). Also check the canonical and og:image links in index.html.
-Search: robots.txt and sitemap.xml are in the site folder. The sitemap is rebuilt
-  each time you run the blog update (update-blog.bat). Submit the sitemap in Google Search Console.
-Titles and descriptions: the home title is in content.js > titles > home; the static
-  description and social preview are in index.html (<head>).
+GOOGLE ANALYTICS
+----------------
+The tag G-WNPLGX0RPK is on every page (same as the old site). It also records:
+start-a-project clicks, WhatsApp, email and social clicks, contact form messages
+("generate_lead"), brief lab use, language and theme switches, and sound turned
+on in the film.
 
-TO FILL BEFORE PUBLISHING
--------------------------
-- Social links in config.js (currently placeholders: https://www.instagram.com/ etc.)
-- The presentation video in media/ (until then, the presentation page shows a note)
-- The contact form connection (see above)
-- The founder's wording in content.js, if needed
+PUBLISHING
+----------
+Upload the whole folder to the web host (or push it to the GitHub repository),
+replacing the old files. The old engine files (app.js, model.js, pencil-model.js,
+orb.js, cursor-squish.js, logo-float.js, pages.js, custom.css, app.css,
+contact-form.js, analytics.js) are no longer used and can be deleted from the host.
+After publishing, submit https://www.eddinocreativelab.com/sitemap.xml in
+Google Search Console.
 
-TECHNICAL NOTES
----------------
-- The site works offline except the Google fonts (fallback fonts are used).
-- The 3D effects need a browser with WebGL (all modern browsers).
-- To publish online, upload the whole folder to any static host.
+TO REVIEW BEFORE PUBLISHING
+---------------------------
+Some text was written for the studio and should be checked by Eddino:
+  - The founder note (content.js > about > note) - it speaks in your name.
+  - "So far: dozens of brands and creators, thousands of projects delivered"
+    (home > change > facts, and about > body) - keep only if it is accurate.
+  - FAQ answers about ownership of files, delivery times and working abroad.
+  - "Three ways to work with us" (services > ways): matches how you sell?
+  - The 3 blog articles (blog/posts/).
+  - The privacy page (content.js > privacy).
+  - Add real client projects to the Work page when you can (see above).
