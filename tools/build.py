@@ -27,9 +27,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 PARTIALS = ROOT / "tools" / "partials"
 PAGES = ["index.html", "services.html", "work.html", "about.html",
-         "contact.html", "blog.html", "privacy.html", "404.html"]
+         "contact.html", "blog/index.html", "privacy.html", "404.html"]
 SITEMAP_PAGES = ["index.html", "services.html", "work.html", "about.html",
-                 "contact.html", "blog.html"]
+                 "contact.html", "blog/index.html"]
 ARROW = ('<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" '
          'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>')
 VOID = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "source", "track", "wbr"}
@@ -260,7 +260,7 @@ def read_posts():
         words = len(strip_tags(en_block.group(1) if en_block else doc).split())
         posts.append({
             "path": f,
-            "file": "blog/posts/" + f.name,
+            "file": "blog/posts/" + f.stem,
             "status": status,
             "date": date,
             "minutes": max(1, math.ceil(words / 220)),
@@ -272,7 +272,7 @@ def read_posts():
     return posts
 
 
-def posts_list_html(posts, en):
+def posts_list_html(posts, en, root=""):
     """Blog list in the same markup as assets/js/site.js draws it."""
     if not posts:
         return '<div class="glass blog-empty"><p>%s</p></div>' % (lookup(en, "blog.empty") or "")
@@ -284,9 +284,29 @@ def posts_list_html(posts, en):
         cards.append(
             '<a class="card glass post-card" href="%s" data-tilt="4" data-reveal data-delay="%.2f">%s<h3>%s</h3><p>%s</p>'
             '<span class="post-meta">%s · %d %s</span><span class="link-arrow">%s %s</span></a>'
-            % (html.escape(p["file"]), i * 0.08, cat, html.escape(p["title"]["en"]), html.escape(p["description"]["en"]),
+            % (html.escape(root + p["file"]), i * 0.08, cat, html.escape(p["title"]["en"]), html.escape(p["description"]["en"]),
                format_date(p["date"], "en"), p["minutes"], html.escape(minutes), html.escape(more), ARROW))
     return "".join(cards)
+
+
+SITE_RE = r"https://www\.eddinocreativelab\.com/"
+
+
+def clean_url(v):
+    """about.html -> about, index.html -> ./ (addresses without .html)."""
+    if re.match(r"^(mailto:|tel:|javascript:|#|data:)", v) or (re.match(r"^[a-z]+:", v) and not re.match(SITE_RE, v)):
+        return v
+    m = re.match(r"^(.*?)([^/]*)\.html(#.*)?$", v)
+    if not m or m.group(1).startswith("assets/") or "/assets/" in m.group(1):
+        return v
+    prefix, name, frag = m.group(1), m.group(2), m.group(3) or ""
+    if name == "index":
+        return (prefix or "./") + frag
+    return prefix + name + frag
+
+
+def clean_links(doc):
+    return re.sub(r'(\s(?:href|content)=")([^"]*\.html(?:#[^"]*)?)(")', lambda m: m.group(1) + clean_url(m.group(2)) + m.group(3), doc)
 
 
 def write_if_changed(path, text):
@@ -315,8 +335,8 @@ def main():
         doc = path.read_text(encoding="utf-8")
         rm = re.search(r'<html[^>]*\sdata-root="([^"]*)"', doc)
         root = rm.group(1) if rm else ""
-        doc = fill_regions(doc, root, cfg, posts_list_html(published, en) if name == "blog.html" else None)
-        doc = bake(doc, en, cfg)
+        doc = fill_regions(doc, root, cfg, posts_list_html(published, en, root) if name == "blog/index.html" else None)
+        doc = clean_links(bake(doc, en, cfg))
         if write_if_changed(path, doc):
             changed.append(name)
 
@@ -332,6 +352,7 @@ def main():
                                    html.escape(lookup(content.get(lang, en), "blog.minutes") or "min"))
         doc = bake(doc, en, cfg, post_meta)
         doc = re.sub(r"<title>.*?</title>", lambda m: "<title>%s | Eddino Creative Lab</title>" % html.escape(p["title"]["en"]), doc, count=1, flags=re.S)
+        doc = clean_links(doc)
         if write_if_changed(p["path"], doc):
             changed.append(p["file"])
 
@@ -347,7 +368,7 @@ def main():
     today = datetime.date.today().isoformat()
     urls = []
     for name in SITEMAP_PAGES:
-        loc = site + "/" + ("" if name == "index.html" else name)
+        loc = site + "/" + re.sub(r"(^|/)index\.html$", r"\1", name).replace(".html", "")
         urls.append("  <url><loc>%s</loc><lastmod>%s</lastmod></url>" % (loc, today))
     for p in published:
         urls.append("  <url><loc>%s/%s</loc><lastmod>%s</lastmod></url>" % (site, p["file"], p["date"]))

@@ -2,7 +2,7 @@
  * edit the files in blog/posts/ and run update-site.bat again. */
 window.EDDINO_BLOG_POSTS = [
   {
-    "file": "blog/posts/the-first-three-seconds.html",
+    "file": "blog/posts/the-first-three-seconds",
     "date": "2026-12-14",
     "minutes": 2,
     "title": {
@@ -19,7 +19,7 @@ window.EDDINO_BLOG_POSTS = [
     }
   },
   {
-    "file": "blog/posts/ai-wont-make-your-brand-stand-out.html",
+    "file": "blog/posts/ai-wont-make-your-brand-stand-out",
     "date": "2026-12-07",
     "minutes": 2,
     "title": {
@@ -36,7 +36,7 @@ window.EDDINO_BLOG_POSTS = [
     }
   },
   {
-    "file": "blog/posts/content-every-week-without-losing-your-brand.html",
+    "file": "blog/posts/content-every-week-without-losing-your-brand",
     "date": "2026-11-30",
     "minutes": 2,
     "title": {

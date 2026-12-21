@@ -1,0 +1,10 @@
+# Clean addresses on Apache hosts (cPanel, Hostinger...): /about shows about.html,
+# and old addresses like /about.html move to /about.
+Options -MultiViews
+RewriteEngine On
+RewriteCond %{THE_REQUEST} \s/+(.*?/)?(?:index)?(.*?)\.html[\s?] [NC]
+RewriteRule ^ /%1%2 [R=301,L,NE]
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME}.html -f
+RewriteRule ^(.+?)/?$ $1.html [L]
+ErrorDocument 404 /404.html
