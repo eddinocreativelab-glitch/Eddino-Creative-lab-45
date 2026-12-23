@@ -16,28 +16,24 @@ window.EDDINO_CONTENT = {
   "en": {
     "meta": {
       "home": {
-        "title": "Eddino Creative Lab | Video editing, motion design and branding that get results",
-        "description": "An AI-driven creative studio: video editing, motion design, 3D, branding, websites and AI-generated content. We help brands stand out and get results. Based in Madagascar, working worldwide in English and French."
-      },
-      "services": {
-        "title": "Services | Eddino Creative Lab",
-        "description": "Video editing, motion design and 3D, brand identity, websites, custom tools and AI-generated content. Everything your brand needs to stand out, in one studio."
+        "title": "Eddino Creative Lab | Creative direction, online presence and e-commerce",
+        "description": "We manage your brand's online presence and grow your online sales: creative direction, social media management, content creation, ads, websites and e-shops, with one team. In English and French."
       },
       "work": {
         "title": "Work | Eddino Creative Lab",
-        "description": "Our 2026 brand film in 3D and motion, the work we make most, and examples chosen for your industry on request."
+        "description": "Our brand film and what we create for brands online: creative direction, social media content, ad creatives, product videos, motion design, websites and e-shops."
       },
       "about": {
         "title": "About | Eddino Creative Lab",
-        "description": "Eddino Creative Lab is a creative studio led by Eddino Martino in Madagascar: video editing, motion design, branding and digital presence for brands and creators."
+        "description": "Eddino Creative Lab is a digital studio led by Eddino Martino: creative direction, online presence management and e-commerce for brands and online stores."
       },
       "contact": {
-        "title": "Contact | Eddino Creative Lab",
-        "description": "Tell us about your brand and your project. Write to us, send a message on WhatsApp or fill in the form. We reply within a couple of working days."
+        "title": "Get a free audit | Eddino Creative Lab",
+        "description": "Tell us about your brand and where you are online today. We reply within a couple of working days to set up your free audit, in English or French."
       },
       "blog": {
         "title": "Blog | Eddino Creative Lab",
-        "description": "Articles and points of view from the studio on video, motion design, branding and what gets results for brands."
+        "description": "Ideas on creative direction, content, social media, ads and e-commerce, from the Eddino Creative Lab studio."
       },
       "privacy": {
         "title": "Privacy | Eddino Creative Lab",
@@ -46,12 +42,15 @@ window.EDDINO_CONTENT = {
       "notfound": {
         "title": "Page not found | Eddino Creative Lab",
         "description": "This page doesn't exist."
+      },
+      "approach": {
+        "title": "Our approach | Eddino Creative Lab",
+        "description": "One team for your whole online presence: creative direction, content, social media management, ads, websites and e-shops, run as one plan, month after month."
       }
     },
     "nav": {
       "home": "Home",
       "about": "About",
-      "services": "Services",
       "work": "Work",
       "blog": "Blog",
       "contact": "Contact",
@@ -59,292 +58,500 @@ window.EDDINO_CONTENT = {
       "main": "Main menu",
       "lang": "Language",
       "theme": "Toggle dark mode",
-      "homeLabel": "Eddino Creative Lab, home page"
+      "homeLabel": "Eddino Creative Lab, home page",
+      "approach": "Approach",
+      "cta": "Free audit"
     },
     "footer": {
       "rights": "© 2026 Eddino Creative Lab. All rights reserved.",
-      "mark": "Brands that stand out, naturally.",
+      "mark": "Your brand online, managed to sell.",
       "explore": "Explore",
       "studio": "Studio",
-      "studioText": "Video, motion and design for brands that want to be remembered. Based in Madagascar, working everywhere.",
+      "studioText": "A digital studio for creative direction, online presence and e-commerce. Based in Madagascar, working worldwide in English and French.",
       "contact": "Contact",
       "follow": "Follow us",
       "privacy": "Privacy"
     },
     "common": {
-      "start": "Start a project",
+      "start": "Get a free audit",
       "getInTouch": "Get in touch",
       "whatsapp": "Chat on WhatsApp",
       "explore": "Explore",
-      "seeServices": "See all services",
       "seeWork": "See our work",
       "soundOn": "Sound on",
       "soundOff": "Sound off",
       "filmLabel": "Eddino Creative Lab brand film, 22 seconds",
       "filmCaption": "Our 2026 brand film: concept, 3D, animation and sound, made by hand in the studio.",
-      "specialty": "Our specialty"
-    },
-    "services": {
-      "tape": "Services",
-      "title": "What we make",
-      "lead": "Complete and flexible solutions, from the first video edit to a full brand presence. Open any service to see what you get.",
-      "goodFor": "Good for:",
-      "list": [
-        {
-          "title": "Video editing",
-          "blurb": "Talking-head videos, testimonials, ads and reels, edited to hold attention from the very first second and lead viewers to act.",
-          "items": ["Talking-head and interview edits", "Testimonial videos", "Ads and UGC-style edits", "Reels, TikToks and short-form series", "Subtitles, sound clean-up and colour", "Versions for every platform"],
-          "for": "Brands on social media, coaches and experts, paid campaigns."
-        },
-        {
-          "title": "Motion design and 3D",
-          "blurb": "Motion graphics, animated logos, 3D product visuals and brand films that make your brand feel premium and memorable.",
-          "items": ["Motion graphics and animated text", "Logo animations", "3D product and brand visuals", "Brand films and intros", "Explainer animations"],
-          "for": "Launches, product brands, events and brand presentations."
-        },
-        {
-          "title": "Brand identity and graphic design",
-          "blurb": "Strategy, logos and visual systems that make your brand recognisable in one second, everywhere it appears.",
-          "items": ["Brand strategy and positioning", "Logo and visual identity", "Brand guidelines", "Social media templates and graphics", "Presentations, print and packaging"],
-          "for": "New brands, rebrands and growing businesses that need consistency."
-        },
-        {
-          "title": "Websites and digital presence",
-          "blurb": "Fast, clear websites and landing pages, and social profiles that tell the same story and turn visitors into customers.",
-          "items": ["Websites and landing pages", "Copywriting focused on conversion", "Social media profiles and content plans", "Analytics and reporting", "Maintenance and updates"],
-          "for": "Businesses whose site is outdated, slow or missing."
-        },
-        {
-          "title": "Creative solutions and custom tools",
-          "blurb": "Business software, dashboards and automations built for the way your team works, so you spend less time on repetitive tasks.",
-          "items": ["Custom internal software", "Business tools and dashboards", "Workflow automation", "Training for your team"],
-          "for": "Teams with manual processes and companies that want their own tools."
-        },
-        {
-          "title": "AI-generated content",
-          "blurb": "When you need more content, faster: AI-generated videos, product visuals and variations, directed, selected and finished by our team.",
-          "items": ["AI-generated videos", "AI product visuals and scenes", "Campaign concepts and moodboards", "Variations for every format and language", "AI presenters and voices, clearly labelled"],
-          "for": "E-commerce, product brands and campaigns that need many versions."
-        }
-      ],
-      "waysTape": "Working together",
-      "waysTitle": "Three ways to <em>work with us</em>.",
-      "ways": [
-        { "title": "One project", "text": "A launch video, a rebrand, a campaign or a website. A clear scope, a timeline and a budget agreed before we start." },
-        { "title": "Monthly content partner", "text": "A set amount of videos and visuals every month, planned with you and adjusted to what performs. Your brand stays visible without you chasing it." },
-        { "title": "Custom build", "text": "A tool, an internal app or an automation built around the way your team works, with training and support." }
-      ],
-      "processTape": "Our process",
-      "processTitle": "How a project <em>runs</em>."
+      "seeApproach": "See our approach"
     },
     "home": {
-      "eyebrow": "AI-driven creative studio · Video · Motion · Brand · Web",
-      "title": "We make brands <em>impossible</em><br>to scroll past.",
-      "lead": "Eddino Creative Lab is an AI-driven creative studio led by Eddino Martino. Video editing and motion design are our first craft. AI-driven tools help us move faster, test more ideas and take one idea into every format, so your brand gets noticed, remembered and chosen.",
+      "eyebrow": "Creative direction · Online presence · <span class=\"nw\">E-commerce</span>",
+      "title": "Your online presence,<br>managed to <em>sell</em>.",
+      "lead": "Eddino Creative Lab is a digital studio that manages the online presence of brands and online stores: creative direction, content, social media, ads, website and e-shop. One team, one plan, and a brand that stays visible, consistent and ready to sell, month after month.",
       "cta2": "Watch our brand film",
-      "whatTape": "What we do",
-      "whatTitle": "One studio for every visual your brand needs.",
-      "reel": {
-        "tape": "Our first craft",
-        "title": "Video editing and motion design, made to <em>hold attention</em>.",
-        "text": "Most videos lose people in the first seconds. We cut, pace, caption and animate so viewers stay until the end and know what to do next. From talking-head videos and testimonials to ads, reels, motion graphics and 3D brand films.",
-        "chips": ["Ads and UGC-style edits", "Talking-head and interviews", "Testimonials", "Reels and short-form", "Motion graphics", "3D and brand films"]
+      "marquee": [
+        "Creative direction",
+        "Social media management",
+        "Content creation",
+        "Community management",
+        "Ad campaigns",
+        "Websites and e-shops",
+        "Product videos",
+        "Motion design",
+        "E-commerce growth"
+      ],
+      "problem": {
+        "tape": "The reality online",
+        "title": "Being online isn't <em>enough anymore</em>.",
+        "text": "Before they buy, your customers check your Instagram, your TikTok, your Google reviews and your website. A page that's rarely updated, a message left unanswered or a slow e-shop, and they buy somewhere else. The brands that show up every day, with a clear style, win the sale.",
+        "points": [
+          {
+            "title": "Silent pages",
+            "text": "An account that posts once a month tells customers the brand isn't really there."
+          },
+          {
+            "title": "Unanswered messages",
+            "text": "Every comment or message left without a reply is a customer who goes elsewhere."
+          },
+          {
+            "title": "Too many channels",
+            "text": "Instagram, TikTok, Facebook, ads, website, e-shop: managing it all takes a full team."
+          }
+        ],
+        "answerTitle": "Our answer: <em>one team</em> for your whole online presence.",
+        "answerText": "We set the creative direction, then plan, create, publish and manage everything, from your social media to your online store, so your brand stays visible, consistent and ready to sell.",
+        "terms": [
+          "Creative direction",
+          "Content",
+          "Social media",
+          "Ads",
+          "Website and e-shop"
+        ],
+        "result": "A brand that <em>sells online</em>"
       },
-      "approach": {
-        "tape": "Our approach",
-        "title": "Results first, then every tool to <em>get there</em>.",
-        "text": "We listen first, then adapt to each brand's goals, audience and budget. Video, motion, design, web and AI content are handled in one place, by a team that knows your brand.",
-        "cta": "Meet the team",
+      "goals": {
+        "tape": "Your goals",
+        "title": "Which goal do you want to reach <em>next</em>?",
+        "lead": "We don't sell separate services. We put the right mix of creative direction, content, social media, ads and e-commerce to work on the goal that matters most for your brand right now.",
+        "includesLabel": "What we put to work",
+        "list": [
+          {
+            "stage": "Visibility",
+            "title": "Be seen everywhere",
+            "text": "A brand that shows up every day on the platforms your customers use, with content that looks like you.",
+            "includes": [
+              "Social media management",
+              "Content creation",
+              "Motion design"
+            ]
+          },
+          {
+            "stage": "Identity",
+            "title": "Look like a brand people remember",
+            "text": "One clear creative direction for everything you show: the look, the tone, the way your products are filmed and photographed.",
+            "includes": [
+              "Creative direction",
+              "Brand identity",
+              "Art direction for shoots"
+            ]
+          },
+          {
+            "stage": "Community",
+            "title": "Build trust and community",
+            "text": "Comments answered, messages handled, real reviews and product videos that turn followers into buyers.",
+            "includes": [
+              "Community management",
+              "Product videos",
+              "Customer testimonials"
+            ]
+          },
+          {
+            "stage": "Sales",
+            "title": "Turn visits into orders",
+            "text": "A website or e-shop that loads fast, explains clearly and makes buying easy, on every phone.",
+            "includes": [
+              "Websites and e-shops",
+              "Product pages",
+              "Landing pages"
+            ]
+          },
+          {
+            "stage": "Ads",
+            "title": "Make your ads pay",
+            "text": "Campaigns with creatives made for each platform, tracked and adjusted every week, so your budget goes to what works.",
+            "includes": [
+              "Ad campaigns",
+              "Ad creatives",
+              "Tracking and reports"
+            ]
+          },
+          {
+            "stage": "Loyalty",
+            "title": "Bring customers back",
+            "text": "Emails, offers and launches that keep your brand in mind after the first order.",
+            "includes": [
+              "Email marketing",
+              "Launch campaigns",
+              "Loyalty offers"
+            ]
+          }
+        ],
+        "foot": "Not sure which goal comes first? We'll tell you after your free audit."
+      },
+      "how": {
+        "tape": "How it works",
+        "title": "One plan, <em>run every month</em>.",
+        "text": "No pile of separate services. One clear plan, managed with you every month.",
         "steps": [
-          { "name": "Listen", "text": "A short call to understand your brand, your customers and the result you need." },
-          { "name": "Plan", "text": "A clear written plan: the idea, what we'll make, the timeline and the budget." },
-          { "name": "Make", "text": "Editing, motion, design and production in one studio, with your feedback at each key step." },
-          { "name": "Measure", "text": "We look at what performed, keep what works and make the next round better." }
+          {
+            "name": "Free audit",
+            "text": "We look at your social media, your website or e-shop, your ads and your numbers."
+          },
+          {
+            "name": "Plan",
+            "text": "A creative direction, a strategy and a content calendar for the next 30 days, built around your goal."
+          },
+          {
+            "name": "Create and manage",
+            "text": "We create the content, publish it, answer your community and run your campaigns."
+          },
+          {
+            "name": "Measure and improve",
+            "text": "A monthly report: what worked, what didn't, and what we do next."
+          }
+        ]
+      },
+      "reel": {
+        "tape": "Made in our studio",
+        "title": "The craft behind <em>every result</em>.",
+        "text": "A strong online presence starts with strong content. Our 2026 brand film shows the level of creative direction, editing, motion and 3D we bring to every brand we work with.",
+        "chips": [
+          "Creative direction",
+          "3D",
+          "Motion design",
+          "Editing",
+          "Sound design",
+          "Made by hand"
         ]
       },
       "change": {
         "tape": "What changes",
         "title": "What changes when we <em>work together</em>.",
         "list": [
-          { "from": "Videos people skip", "to": "Videos that hold attention from the first second" },
-          { "from": "Posting when there's time", "to": "A content plan that runs every week" },
-          { "from": "A logo and a few templates", "to": "A brand people recognise in one second" },
-          { "from": "A website that just exists", "to": "A website that turns visitors into conversations" },
-          { "from": "Hours lost on repetitive tasks", "to": "Tools that give your team time back" }
-        ],
-        "facts": "So far: dozens of brands and creators, thousands of projects delivered, in English and French."
-      },
-      "aiDriven": {
-        "tape": "AI-driven, human-made",
-        "title": "Creative craft at <em>AI-driven</em> speed.",
-        "text": "Brands now need more content, in more formats, faster than ever. We pair human taste with AI-driven tools at every step: research, scripts, editing, versions and testing. You get work that looks crafted, delivered at the pace social media asks for.",
-        "points": [
           {
-            "title": "Faster delivery",
-            "text": "AI takes the repetitive work, so your edits and visuals reach you sooner."
+            "from": "Pages that post once a month",
+            "to": "A brand that shows up every day"
           },
           {
-            "title": "More ideas tested",
-            "text": "Several hooks, cuts and visuals for each idea, to find what your audience responds to."
+            "from": "A different look on every channel",
+            "to": "One clear creative direction everywhere"
           },
           {
-            "title": "Every format covered",
-            "text": "One idea turned into every size, length and language your channels need."
+            "from": "Messages left unanswered",
+            "to": "Every comment and message answered"
+          },
+          {
+            "from": "A store with visits but few orders",
+            "to": "An e-shop built to sell"
+          },
+          {
+            "from": "Guessing what works",
+            "to": "Clear numbers and next steps every month"
           }
         ],
-        "marquee": [
-          "Video editing",
-          "Motion design",
-          "3D",
-          "Brand identity",
-          "Websites",
-          "AI-driven content",
-          "Creative automation",
-          "Ads that convert"
-        ]
-      },
-      "ai": {
-        "tape": "When you need more, faster",
-        "title": "AI-generated content, <em>directed by people</em>.",
-        "text": "For brands that need a lot of content or many versions, we add AI-generated videos and visuals to our craft. Every piece is directed, selected and finished by our team, and you always know what was made with AI.",
-        "items": [
-          { "title": "AI-generated videos", "text": "Short videos and animated visuals for social media, ads and presentations." },
-          { "title": "AI product visuals", "text": "Your product in new settings and seasons, starting from one good photo." },
-          { "title": "Versions for every platform", "text": "One idea adapted to every format, size and language, ready to test." }
-        ],
-        "note": "We never present AI-generated people as real customers, and we never use someone's face or voice without consent."
+        "facts": "So far: dozens of brands and creators, thousands of projects delivered, in English and French."
       },
       "faq": {
         "tape": "Questions",
         "title": "Questions brands <em>ask us</em>.",
         "items": [
-          { "q": "Are your videos made with AI?", "a": "Our videos are edited and animated by people. Our brand film, for example, was designed and animated in 3D in the studio. We use AI only where it helps, such as extra visuals, versions in other languages, or when you ask for AI-generated content, and we always tell you." },
-          { "q": "Who owns the content you make?", "a": "Once the project is paid, the final files are yours to use for your brand. For AI-generated assets we only use tools whose terms allow commercial use." },
-          { "q": "Do you work with brands outside Madagascar?", "a": "Yes. We work remotely with brands and creators in other countries, in English and French. Calls, reviews and delivery all happen online." },
-          { "q": "How fast can you deliver?", "a": "It depends on the project. Video edits and social content can take days; a brand identity, a brand film or a website takes a few weeks. You get the timeline in the plan before anything starts." },
-          { "q": "What do you need from me to start?", "a": "A short conversation about your brand and your goal. If you have footage, a logo, photos or examples you like, send them. If you have nothing yet, that's fine: we can start from zero." },
-          { "q": "Can you work with our existing brand?", "a": "Yes. We can keep your identity exactly as it is and produce videos and content with it, refresh it, or rebuild it if it's holding you back." }
+          {
+            "q": "What does managing our online presence include?",
+            "a": "Everything that keeps your brand visible and active online: strategy, content creation, publishing on your social media, replies to comments and messages, ad campaigns, and updates to your website or e-shop. We adapt the mix to your goals and your budget."
+          },
+          {
+            "q": "What is creative direction, and do we need it?",
+            "a": "Creative direction is the guiding idea behind everything your brand shows: the look, the tone, the colours, the way your products are filmed and photographed. With it, every post, ad and page feels like the same brand, which makes you recognisable and trusted. We set it up with you at the start, then keep every piece consistent."
+          },
+          {
+            "q": "Do you work with e-commerce brands?",
+            "a": "Yes. We help online stores on Shopify, WooCommerce or their own site with product content, ads, product pages and the e-shop itself. We also work with service businesses, creators and local brands that want a stronger presence online."
+          },
+          {
+            "q": "Do you manage the ads too?",
+            "a": "Yes. We can create and run your Meta and TikTok campaigns, or work hand in hand with your media buyer if you already have one. The ad accounts stay in your name."
+          },
+          {
+            "q": "How fast can we start?",
+            "a": "After the free audit, you receive your plan within a few days. The first content usually goes live within one to two weeks, depending on what we need from you (access, products, brand files)."
+          },
+          {
+            "q": "How much does it cost?",
+            "a": "It depends on your channels and the amount of content you need. We work with monthly plans or one-off projects (a launch, a website, an e-shop), and you get a clear quote after the free audit, with no commitment."
+          },
+          {
+            "q": "Do you use AI?",
+            "a": "Sometimes, as a tool to work faster, never instead of people. Creative direction, writing, editing and the final look are done by our team, and our brand film is made entirely by hand."
+          },
+          {
+            "q": "Do you work with brands outside Madagascar?",
+            "a": "Yes. We're based in Madagascar and work with brands worldwide, fully online, in English and French."
+          }
         ]
       },
-      "ctaTitle": "Let's make your brand <em>stand out</em>, naturally.",
-      "ctaButton": "Get in touch"
+      "ctaTitle": "Ready to grow your <em>brand online</em>?",
+      "ctaButton": "Get a free audit"
+    },
+    "approach": {
+      "tape": "Our approach",
+      "title": "One team for your <em>whole online presence</em>.",
+      "lead": "Creative direction, content, management and e-commerce work as one. Every month we learn what works for your brand, and do more of it.",
+      "system": {
+        "tape": "The system",
+        "title": "Four steps, <em>one loop</em>.",
+        "parts": [
+          {
+            "name": "Plan",
+            "text": "We audit your presence, study your audience and your competitors, and build a monthly plan and content calendar.",
+            "items": [
+              "Presence audit",
+              "Audience and competitors",
+              "Content calendar"
+            ]
+          },
+          {
+            "name": "Create",
+            "text": "Creative direction, video, visuals, motion design and brand identity, all made in one studio, in your style.",
+            "items": [
+              "Creative direction",
+              "Video and motion design",
+              "Visuals and identity"
+            ]
+          },
+          {
+            "name": "Manage",
+            "text": "We publish, answer comments and messages, and run your ad campaigns, every week.",
+            "items": [
+              "Social media management",
+              "Community management",
+              "Ad campaigns"
+            ]
+          },
+          {
+            "name": "Grow",
+            "text": "We improve your website and e-shop, read the numbers and decide the next steps with you.",
+            "items": [
+              "Website and e-shop",
+              "Monthly report",
+              "Next steps"
+            ]
+          }
+        ],
+        "loop": "Every month, the loop starts again, a little smarter."
+      },
+      "monthly": {
+        "tape": "Every month",
+        "title": "What you get <em>every month</em>.",
+        "list": [
+          "A monthly strategy and content calendar",
+          "Creative direction for every campaign and shoot",
+          "Posts, stories and short videos, published for you",
+          "Replies to comments and messages",
+          "Ad campaigns and updates to your website or e-shop",
+          "A report with numbers, lessons and next steps"
+        ],
+        "note": "The exact mix depends on your goal and your channels, and we adjust it every month."
+      },
+      "waysTape": "Ways to work with us",
+      "waysTitle": "Start where it makes <em>sense for you</em>.",
+      "ways": [
+        {
+          "title": "Online presence",
+          "text": "Your social media managed every month: creative direction, content, publishing and community, for brands that want to be seen and remembered."
+        },
+        {
+          "title": "E-commerce growth",
+          "text": "For online stores: product content, ads, product pages and e-shop improvements, run as one plan to sell more."
+        },
+        {
+          "title": "Launch or rebrand",
+          "text": "A new brand, website, e-shop or product: creative direction, identity, pages and launch content, ready in a few weeks."
+        }
+      ],
+      "processTape": "How we start",
+      "processTitle": "From free audit to <em>first results</em>.",
+      "where": {
+        "tape": "Where we work",
+        "title": "Everywhere your customers <em>find you</em>.",
+        "text": "We manage the places where your brand is seen, compared and chosen.",
+        "items": [
+          {
+            "title": "Social media",
+            "text": "Instagram, TikTok, Facebook, LinkedIn and YouTube: planned, published and answered."
+          },
+          {
+            "title": "Ads",
+            "text": "Meta, TikTok and Google campaigns, with creatives made for each platform."
+          },
+          {
+            "title": "Website and e-shop",
+            "text": "Shopify, WooCommerce or a custom site: pages that load fast, explain clearly and sell."
+          }
+        ]
+      }
     },
     "lab": {
-      "tape": "Brief lab",
-      "title": "Try the <em>brief lab</em>.",
-      "intro": "Pick your sector and your goal. The plan changes with your choices: it's the kind of campaign we would build for you.",
+      "tape": "Growth plan",
+      "title": "Get your <em>growth plan</em> in 10 seconds.",
+      "intro": "Pick your sector and your goal. The plan changes with your choices: it's the kind of plan we would build for your brand.",
       "sectorLabel": "Your sector",
       "goalLabel": "Your goal",
       "planFor": "Plan for",
       "rows": {
-        "idea": "The idea",
-        "video": "The video",
+        "idea": "The angle",
+        "video": "The videos",
         "visuals": "Visuals and motion",
         "mix": "Content mix",
         "where": "Where it runs",
         "measure": "What we measure"
       },
-      "note": "This is a starting point. A real plan is built with you, from your brand and your audience.",
+      "note": "This is a starting point. Your real plan is built with you, from your products, your customers and your numbers.",
       "cta": "Build the real one with us",
       "sectors": [
         {
-          "name": "Beauty and care",
-          "visuals": "Product close-ups, texture shots and motion graphics, with shade and packaging variations",
+          "name": "Beauty and skincare",
+          "visuals": "Texture close-ups, before and after, routines in motion and shade variations",
           "ideas": [
-            "A reveal series: the new product appears in your customers' daily rituals, one morning at a time.",
-            "A visual signature people recognise in one glance, repeated across every post, ad and package.",
-            "Short, honest demos that answer the one question that stops people from buying."
+            "A countdown to the new formula, then a reveal inside a real morning routine.",
+            "Five hooks for one product: the texture, the result, the price, the routine, the review.",
+            "Real routines and honest close-ups that answer the question: does it really work?",
+            "A weekly routine series your followers save and come back to."
           ]
         },
         {
-          "name": "Food and drink",
-          "visuals": "Appetising product scenes, animated menus and packaging, seasonal versions of the same dish or drink",
+          "name": "Fashion and accessories",
+          "visuals": "Lookbook visuals, try-on edits, colourways and styled flat lays",
           "ideas": [
-            "Taste it before tasting it: slow, close-up, sensory videos that make the new product impossible to miss.",
-            "One moment of the day your brand owns, shown again and again until people think of you at that moment.",
-            "Offers and combos shown in motion, each with a clear reason to order today."
+            "A drop campaign: teasers, behind the scenes, then the reveal with a clear deadline.",
+            "One piece styled three ways in each ad, so every customer can picture it on them.",
+            "Try-on videos that show sizes, fabrics and fit honestly.",
+            "Weekly outfit ideas built around your bestsellers."
           ]
         },
         {
-          "name": "Tourism and hospitality",
-          "visuals": "Destination films, room and experience visuals, animated maps and seasonal campaign imagery",
+          "name": "Food and drinks",
+          "visuals": "Appetising close-ups, slow pours, packaging in motion and seasonal versions",
           "ideas": [
-            "A trailer for the stay: the experience told like a short film, from arrival to the last sunset.",
-            "Postcards from your place: a series people save for their next trip.",
-            "Stays and packages shown step by step, ending with a simple way to book."
+            "Taste it before tasting it: slow, sensory videos for the new flavour.",
+            "Hooks built on cravings, moments of the day and bundle offers.",
+            "Behind the scenes: where it comes from, how it's made, who makes it.",
+            "A weekly recipe or pairing series featuring your products."
           ]
         },
         {
-          "name": "Fashion and lifestyle",
-          "visuals": "Lookbook visuals, motion edits, colourways and campaign backdrops",
+          "name": "Home and living",
+          "visuals": "Product scenes in real rooms, 3D renders and before-and-after spaces",
           "ideas": [
-            "A drop countdown: teaser videos, behind the scenes, then the reveal.",
-            "A style people recognise from across the feed, built on one strong visual rule.",
-            "Each piece styled three ways, so every customer can picture themselves wearing it."
+            "The product revealed in a room makeover, from empty to finished.",
+            "Problem and solution ads: the mess, the product, the result.",
+            "Room tours and close-ups that show the materials and the quality.",
+            "Weekly styling tips that keep your products in every season's ideas."
           ]
         },
         {
-          "name": "Tech and services",
-          "visuals": "Explainer animations, interface mockups, 3D icons and diagrams",
+          "name": "Health and wellness",
+          "visuals": "Clean product visuals, routine videos and explainer animations",
           "ideas": [
-            "The problem in 5 seconds, the solution in 15: launch videos that explain without jargon.",
-            "Short expert takes from your team, edited to be clear, human and easy to share.",
-            "Short demos that show one result at a time, each ending with a clear next step."
+            "A 30-day challenge that launches the product with your community.",
+            "Ads that explain the benefit in one clear sentence, then show the routine.",
+            "Expert explanations and customer stories, always honest about results.",
+            "A weekly series of short, useful tips around your products."
           ]
         },
         {
-          "name": "Local business and retail",
-          "visuals": "Shop and product visuals, animated offer posters, seasonal and holiday versions",
+          "name": "Digital products and services",
+          "visuals": "Interface mockups, motion explainers, 3D icons and result screens",
           "ideas": [
-            "A neighbourhood reveal: the opening or the new product shown through the people who make it.",
-            "The faces and stories behind the counter, so people know who they are buying from.",
-            "Weekly offers designed as a recognisable series, easy to spot and easy to share."
+            "A launch week with live demos, a countdown and early-bird offers.",
+            "The problem in 5 seconds, the solution in 15: ads that explain without jargon.",
+            "Case studies and screen recordings that show the result step by step.",
+            "Weekly tips that prove your expertise and bring new leads."
           ]
         }
       ],
       "goals": [
         {
-          "name": "Launch something new",
-          "video": "A 15 to 30 second launch film, plus vertical cut-downs for reels and stories",
-          "mix": "Teasers, the reveal, then proof and answers to the first questions",
-          "where": "Instagram, TikTok, Facebook, your website and WhatsApp",
-          "measure": "Reach, sign-ups or pre-orders, cost per result"
+          "name": "Launch a product",
+          "video": "A teaser, a reveal and a demo, cut for Reels, TikTok and ads",
+          "mix": "Teasers before launch, the reveal on day one, proof and reviews after",
+          "where": "Reels, TikTok, Meta ads, your store and email",
+          "measure": "Waitlist sign-ups, launch-week sales and cost per order"
         },
         {
-          "name": "Get known",
-          "video": "A recurring video format your audience learns to recognise",
-          "mix": "3 to 5 posts a week mixing video, visuals and stories",
-          "where": "Instagram, TikTok and Facebook, plus LinkedIn when it fits",
-          "measure": "Views, watch time, saves and shares, follower growth"
+          "name": "Sell more online",
+          "video": "Short ads and product videos, each with a different hook",
+          "mix": "Ads, product pages and offers working together",
+          "where": "Meta and TikTok ads, your e-shop, then retargeting",
+          "measure": "Orders, conversion rate, cost per order and return on ad spend"
         },
         {
-          "name": "Sell more",
-          "video": "Short ads with a hook in the first 3 seconds, tested in several versions",
-          "mix": "Ads, product demos, offers and answers to objections",
-          "where": "Paid social ads, your website or online shop, WhatsApp Business",
-          "measure": "Clicks, conversion rate, cost per sale, return on ad spend"
+          "name": "Build trust",
+          "video": "Demos, UGC-style reviews and behind the scenes",
+          "mix": "Proof first: reviews, demos, before and after, the founder's story",
+          "where": "Product pages, Reels, TikTok and retargeting ads",
+          "measure": "Add-to-cart rate, conversion rate and returning visitors"
+        },
+        {
+          "name": "Grow on social media",
+          "video": "A weekly batch of short videos in your brand style",
+          "mix": "Education, product, community and offers, planned a month ahead",
+          "where": "Instagram, TikTok, Facebook and LinkedIn",
+          "measure": "Followers, reach, engagement and messages received"
         }
       ]
     },
     "work": {
       "tape": "Our work",
-      "title": "Who we are, <em>in motion</em>",
-      "lead": "Our 2026 brand film, then the kind of work we make most. For examples in your industry, ask us: we'll send the projects that matter for you.",
-      "ctaTitle": "Want to see our work up close?",
-      "ctaText": "Request a sample of our work and we'll send you examples chosen for your project.",
-      "ctaButton": "Request a sample of our work",
+      "title": "Content made <em>to sell</em>.",
+      "lead": "Our brand film shows our craft. Below, what we create and manage for brands online. For examples in your industry, ask us: we'll send the ones that matter for you.",
+      "ctaTitle": "Want examples for your industry?",
+      "ctaText": "Tell us what you sell and we'll send examples chosen for your brand.",
+      "ctaButton": "Request examples",
       "ctaWhatsapp": "Or write to us on WhatsApp",
-      "framesTape": "Frames from the film",
-      "frames": ["3D objects on magenta", "The Design with Passion pencil", "Ribbons carrying our messages", "Creative solutions for modern brands"],
-      "mostTape": "What we make most",
-      "mostTitle": "From the first cut to the <em>final frame</em>.",
+      "framesTape": "Frames from our brand film",
+      "frames": [
+        "3D objects on magenta",
+        "The Design with Passion pencil",
+        "Ribbons carrying our messages",
+        "Creative solutions for modern brands"
+      ],
+      "mostTape": "What we create and manage",
+      "mostTitle": "Every piece made for <em>a goal</em>.",
       "most": [
-        { "title": "Video ads and UGC-style edits", "text": "Short ads built around a hook, a product and a clear action, for social media and paid campaigns." },
-        { "title": "Testimonials and talking-head videos", "text": "Interviews and expert videos cut tight, with captions and pacing that keep people watching." },
-        { "title": "3D and motion design", "text": "Animated logos, motion graphics, product visuals and brand films like the one above." },
-        { "title": "Brand identities and presentations", "text": "Logos, visual systems and brand presentations that make a business look as serious as it is." },
-        { "title": "Websites and tools", "text": "Websites, landing pages and custom tools for brands and businesses." },
-        { "title": "AI-generated content", "text": "Videos, product scenes and content series made with AI when a brand needs many versions, finished by hand." }
+        {
+          "title": "Creative direction and identity",
+          "text": "The idea, the look and the tone behind your brand: logos, colours, visual systems and art direction for shoots."
+        },
+        {
+          "title": "Social media content",
+          "text": "Posts, stories and short videos planned every month and made to fit each platform."
+        },
+        {
+          "title": "Ad creatives",
+          "text": "Short ads built around a hook, a product and one clear action, in every format."
+        },
+        {
+          "title": "Product videos",
+          "text": "Demos, unboxings and close-ups that show what your product does and why it's worth it."
+        },
+        {
+          "title": "Motion design and 3D",
+          "text": "Animated visuals, 3D renders and brand films like the one above."
+        },
+        {
+          "title": "Websites and e-shops",
+          "text": "Fast, clear websites and online stores, with product pages built to sell."
+        }
       ],
       "projectsTape": "Selected projects",
       "projects": [
@@ -368,65 +575,87 @@ window.EDDINO_CONTENT = {
       "tape": "About us",
       "title": "Who we are",
       "tape1": "1 — Who we are",
-      "lead": "Eddino Creative Lab is a creative studio led by <strong>Eddino Martino</strong>, a digital visual artist with a strong background in video editing, motion design and visual creativity, and a clear eye for what makes a brand memorable.",
-      "body": "We help brands, creators and businesses get noticed and grow, in English and French. So far we have worked with dozens of creators and brands, producing thousands of projects.",
-      "body2": "In 2026 we opened a new chapter: video, motion and design now work hand in hand with websites, custom tools and AI-generated content, all built around one question: what result does this brand need?",
+      "lead": "Eddino Creative Lab is a digital studio led by <strong>Eddino Martino</strong>, a digital visual artist and creative director with a strong background in video editing, motion design and visual creativity.",
+      "body": "We started by editing ads, testimonials and brand videos for creators and businesses: dozens of creators and brands and thousands of projects so far. Along the way, we learned what makes people stop, trust and buy.",
+      "body2": "Today we manage the online presence of brands and online stores: creative direction, content, social media, ads, websites and e-shops, handled by one team and built around one question: what will make this brand grow online?",
       "caption": "Eddino Martino · Founder",
       "tape2": "2 — What makes us different",
       "pillars": [
-        { "title": "Video and motion at the core", "text": "Editing and animation are our first craft. We know what makes people stop, watch and remember." },
-        { "title": "Flexible by design", "text": "We adapt to each client's goals, budget and timeline, from the first brief to the final delivery." },
-        { "title": "Results over decoration", "text": "Every piece is made to be understood at a glance, remembered long after, and to move your numbers." }
+        {
+          "title": "Craft that stops the scroll",
+          "text": "Video editing and motion design are our first craft. We know what holds attention, second by second."
+        },
+        {
+          "title": "A clear creative direction",
+          "text": "Every post, ad and page follows the same idea and the same style, so your brand is recognised at a glance."
+        },
+        {
+          "title": "One team, results first",
+          "text": "Creative direction, content, social media, ads and e-shop in one team, with a number to move and a report every month."
+        }
       ],
-      "quote": "By bringing <em>video</em>, <em>design</em> and <em>digital presence</em> together, we help brands <em>stand out naturally</em> in a fast-moving digital world.",
+      "quote": "We bring <em>creative direction</em>, <em>content</em> and <em>e-commerce</em> together so brands <em>grow online</em>, naturally.",
       "noteTape": "A note from Eddino",
-      "note": "I started as a digital visual artist: editing, design, motion. Over the years I saw the same thing again and again: brands with good products that nobody noticed. Great video and design change that. That's why I built Eddino Creative Lab: one studio that thinks about your results first, then uses every tool, from a pencil to 3D and AI, to get there.",
+      "note": "I started as a digital visual artist: editing, design, motion. Over the years I saw the same thing again and again: brands with good products that nobody noticed online. A clear creative direction, strong content and a well-managed presence change that. That's why I built Eddino Creative Lab: one studio that thinks about your growth first, then uses every tool, from a pencil to 3D, to get there.",
       "noteSign": "Eddino Martino, founder",
-      "where": "Based in Madagascar, working with brands and creators everywhere, fully online when needed."
+      "where": "Based in Madagascar, working with brands everywhere, fully online."
     },
     "contact": {
       "tape": "Contact",
-      "title": "Let's make something <em>great</em> together.",
-      "lead": "Tell us about your brand, your project and your timeline. We reply within a couple of working days, in English or French.",
+      "title": "Let's grow your <em>brand online</em>.",
+      "lead": "Tell us about your brand, where you are online today and your goal. We reply within a couple of working days to set up your free audit, in English or French.",
       "hello": "Say hello",
-      "line": "Video · Motion · Branding · Web · AI content",
-      "chips": ["Video editing", "Motion design", "Brand identity", "Web presence"],
+      "line": "Creative direction, online presence and e-commerce",
+      "chips": [
+        "Creative direction",
+        "Social media",
+        "Ads",
+        "Websites and e-shops"
+      ],
       "name": "Your name",
       "email": "Email",
-      "company": "Brand or company (optional)",
-      "needs": "What can we help with?",
-      "needsList": ["Video editing", "Motion design and 3D", "Brand identity and design", "Website", "Custom tools", "AI-generated content", "Not sure yet"],
-      "message": "Tell us about your project",
-      "messagePh": "Your brand, your goal, your timeline…",
+      "company": "Your website, e-shop or Instagram (optional)",
+      "needs": "What's your main goal?",
+      "needsList": [
+        "Manage our social media",
+        "Creative direction or rebranding",
+        "Sell more online",
+        "Ads that pay",
+        "A website or e-shop",
+        "Launch a brand or product",
+        "Not sure yet"
+      ],
+      "message": "Tell us about your brand",
+      "messagePh": "What you sell, where you are online, your goal…",
       "send": "Send message",
       "sending": "Sending…",
       "sent": "Message sent",
       "success": "Thanks! We'll reply to {email} within a couple of working days.",
-      "invalid": "Add your name, a valid email and a few words about your project.",
+      "invalid": "Add your name, a valid email and a few words about your brand.",
       "error": "The message couldn't be sent. Check your connection and try again, or write to us on WhatsApp.",
       "nextTitle": "What happens next",
       "next": [
         "We read your message and reply within a couple of working days.",
-        "We set up a short call to understand your brand and your goal.",
-        "You receive a clear plan with the timeline and the budget."
+        "We set up a free audit call to look at your brand, your social media and your website or e-shop.",
+        "You receive a plan and a clear quote, with no commitment."
       ]
     },
     "blog": {
       "tape": "Blog",
       "title": "Points of <em>view</em> & articles",
-      "lead": "Articles and points of view from our studio on video, motion design, branding and what gets results.",
+      "lead": "Ideas on creative direction, content, social media, ads and e-commerce, from our studio.",
       "empty": "No articles yet. The first ones are on their way.",
       "readMore": "Read the article",
       "back": "Back to the blog",
       "minutes": "min read",
-      "ctaTitle": "Want this kind of thinking on <em>your brand</em>?",
-      "ctaButton": "Get in touch"
+      "ctaTitle": "Want this kind of thinking for <em>your brand</em>?",
+      "ctaButton": "Get a free audit"
     },
     "privacy": {
       "tape": "Privacy",
       "title": "Your <em>privacy</em>",
       "updated": "Last updated: December 2026",
-      "body": "<h2>What we collect</h2><p>When you send the contact form, we receive your name, your email address, the name of your brand if you add it, the services you selected and your message. The form is delivered to us by Formspree, a form service. We use this information only to answer you and to prepare a proposal.</p><h2>Measuring visits</h2><p>This site uses Google Analytics to count visits and see which pages are useful. It collects technical information such as the pages viewed, the type of device and the approximate country, through cookies. It does not tell us who you are.</p><h2>Your settings</h2><p>Your language and light or dark mode choices are saved in your browser so the site remembers them. They are not sent to us.</p><h2>WhatsApp and email</h2><p>If you write to us on WhatsApp or by email, your message is handled by those services and kept in our inbox so we can follow the conversation.</p><h2>How long we keep it</h2><p>We keep messages as long as needed to answer you and follow our work together. You can ask us at any time to see, correct or delete the information we hold about you.</p><h2>Contact</h2><p>For any question about your information, write to <a href=\"mailto:contact@eddinocreativelab.com\">contact@eddinocreativelab.com</a>.</p>"
+      "body": "<h2>What we collect</h2><p>When you send the contact form, we receive your name, your email address, the link to your website, e-shop or social media if you add it, the goals you selected and your message. The form is delivered to us by Formspree, a form service. We use this information only to answer you and to prepare a proposal.</p><h2>Measuring visits</h2><p>This site uses Google Analytics to count visits and see which pages are useful. It collects technical information such as the pages viewed, the type of device and the approximate country, through cookies. It does not tell us who you are.</p><h2>Your settings</h2><p>Your language and light or dark mode choices are saved in your browser so the site remembers them. They are not sent to us.</p><h2>WhatsApp and email</h2><p>If you write to us on WhatsApp or by email, your message is handled by those services and kept in our inbox so we can follow the conversation.</p><h2>How long we keep it</h2><p>We keep messages as long as needed to answer you and follow our work together. You can ask us at any time to see, correct or delete the information we hold about you.</p><h2>Contact</h2><p>For any question about your information, write to <a href=\"mailto:contact@eddinocreativelab.com\">contact@eddinocreativelab.com</a>.</p>"
     },
     "notfound": {
       "tape": "404",
@@ -435,32 +664,27 @@ window.EDDINO_CONTENT = {
       "button": "Back to the homepage"
     }
   },
-
   "fr": {
     "meta": {
       "home": {
-        "title": "Eddino Creative Lab | Montage vidéo, motion design et image de marque qui donnent des résultats",
-        "description": "Un studio créatif boosté par l'IA : montage vidéo, motion design, 3D, identité de marque, sites web et contenus générés par IA. Nous aidons les marques à se démarquer et à obtenir des résultats. Basés à Madagascar, nous travaillons partout, en français et en anglais."
-      },
-      "services": {
-        "title": "Services | Eddino Creative Lab",
-        "description": "Montage vidéo, motion design et 3D, identité de marque, sites web, outils sur mesure et contenus générés par IA. Tout ce qu'il faut à votre marque pour se démarquer, dans un seul studio."
+        "title": "Eddino Creative Lab | Direction créative, présence en ligne et e-commerce",
+        "description": "Nous gérons la présence en ligne de votre marque et développons vos ventes en ligne : direction créative, gestion des réseaux sociaux, création de contenu, publicités, sites web et e-shops, avec une seule équipe. En français et en anglais."
       },
       "work": {
-        "title": "Réalisations | Eddino Creative Lab",
-        "description": "Notre film de marque 2026 en 3D et motion, ce que nous créons le plus, et des exemples choisis pour votre secteur sur demande."
+        "title": "Projets | Eddino Creative Lab",
+        "description": "Notre film de marque et ce que nous créons pour les marques en ligne : direction créative, contenus pour les réseaux sociaux, créas publicitaires, vidéos produit, motion design, sites web et e-shops."
       },
       "about": {
         "title": "À propos | Eddino Creative Lab",
-        "description": "Eddino Creative Lab est un studio créatif dirigé par Eddino Martino à Madagascar : montage vidéo, motion design, image de marque et présence digitale pour les marques et les créateurs."
+        "description": "Eddino Creative Lab est un studio digital dirigé par Eddino Martino : direction créative, gestion de présence en ligne et e-commerce pour les marques et les boutiques en ligne."
       },
       "contact": {
-        "title": "Contact | Eddino Creative Lab",
-        "description": "Parlez-nous de votre marque et de votre projet. Écrivez-nous, envoyez un message WhatsApp ou remplissez le formulaire. Réponse sous quelques jours ouvrés."
+        "title": "Audit gratuit | Eddino Creative Lab",
+        "description": "Parlez-nous de votre marque et de votre présence en ligne actuelle. Nous répondons sous quelques jours ouvrés pour organiser votre audit gratuit, en français ou en anglais."
       },
       "blog": {
         "title": "Blog | Eddino Creative Lab",
-        "description": "Articles et points de vue du studio sur la vidéo, le motion design, la marque et ce qui donne des résultats."
+        "description": "Des idées sur la direction créative, le contenu, les réseaux sociaux, la publicité et l'e-commerce, par le studio Eddino Creative Lab."
       },
       "privacy": {
         "title": "Confidentialité | Eddino Creative Lab",
@@ -469,12 +693,15 @@ window.EDDINO_CONTENT = {
       "notfound": {
         "title": "Page introuvable | Eddino Creative Lab",
         "description": "Cette page n'existe pas."
+      },
+      "approach": {
+        "title": "Notre approche | Eddino Creative Lab",
+        "description": "Une seule équipe pour toute votre présence en ligne : direction créative, contenus, gestion des réseaux sociaux, publicités, sites web et e-shops, menés comme un seul plan, mois après mois."
       }
     },
     "nav": {
       "home": "Accueil",
       "about": "À propos",
-      "services": "Services",
       "work": "Projets",
       "blog": "Blog",
       "contact": "Contact",
@@ -482,292 +709,500 @@ window.EDDINO_CONTENT = {
       "main": "Menu principal",
       "lang": "Langue",
       "theme": "Changer de thème",
-      "homeLabel": "Eddino Creative Lab, page d'accueil"
+      "homeLabel": "Eddino Creative Lab, page d'accueil",
+      "approach": "Approche",
+      "cta": "Audit gratuit"
     },
     "footer": {
       "rights": "© 2026 Eddino Creative Lab. Tous droits réservés.",
-      "mark": "Des marques qui se démarquent, naturellement.",
+      "mark": "Votre marque en ligne, gérée pour vendre.",
       "explore": "Explorer",
       "studio": "Studio",
-      "studioText": "Vidéo, motion et design pour les marques qui veulent marquer les esprits. Basés à Madagascar, présents partout.",
+      "studioText": "Un studio digital de direction créative, de présence en ligne et d'e-commerce. Basés à Madagascar, nous travaillons partout dans le monde, en français et en anglais.",
       "contact": "Contact",
       "follow": "Suivez-nous",
       "privacy": "Confidentialité"
     },
     "common": {
-      "start": "Lancer un projet",
+      "start": "Demander un audit gratuit",
       "getInTouch": "Nous contacter",
       "whatsapp": "Écrire sur WhatsApp",
       "explore": "Découvrir",
-      "seeServices": "Voir tous les services",
-      "seeWork": "Voir nos réalisations",
+      "seeWork": "Voir nos projets",
       "soundOn": "Activer le son",
       "soundOff": "Couper le son",
       "filmLabel": "Film de marque Eddino Creative Lab, 22 secondes",
       "filmCaption": "Notre film de marque 2026 : concept, 3D, animation et son, réalisés à la main au studio.",
-      "specialty": "Notre spécialité"
-    },
-    "services": {
-      "tape": "Services",
-      "title": "Ce que nous créons",
-      "lead": "Des solutions complètes et flexibles, du premier montage vidéo à une présence de marque complète. Ouvrez un service pour voir ce que vous obtenez.",
-      "goodFor": "Idéal pour :",
-      "list": [
-        {
-          "title": "Montage vidéo",
-          "blurb": "Vidéos face caméra, témoignages, publicités et reels, montés pour retenir l'attention dès la première seconde et donner envie d'agir.",
-          "items": ["Montage face caméra et interviews", "Vidéos témoignages", "Publicités et montages style UGC", "Reels, TikToks et séries courtes", "Sous-titres, nettoyage du son et étalonnage", "Versions pour chaque plateforme"],
-          "for": "Les marques sur les réseaux sociaux, les coachs et experts, les campagnes payantes."
-        },
-        {
-          "title": "Motion design et 3D",
-          "blurb": "Motion graphics, logos animés, visuels produits en 3D et films de marque qui donnent à votre marque une image haut de gamme et mémorable.",
-          "items": ["Motion graphics et textes animés", "Animations de logo", "Visuels 3D de produits et de marque", "Films de marque et génériques", "Animations explicatives"],
-          "for": "Les lancements, les marques produits, les événements et les présentations de marque."
-        },
-        {
-          "title": "Identité de marque et graphisme",
-          "blurb": "Stratégie, logos et systèmes visuels qui rendent votre marque reconnaissable en une seconde, partout où elle apparaît.",
-          "items": ["Stratégie et positionnement de marque", "Logo et identité visuelle", "Charte graphique", "Modèles et visuels pour les réseaux sociaux", "Présentations, impression et packaging"],
-          "for": "Les nouvelles marques, les refontes et les entreprises en croissance qui ont besoin de cohérence."
-        },
-        {
-          "title": "Sites web et présence digitale",
-          "blurb": "Des sites et des landing pages rapides et clairs, et des réseaux sociaux qui racontent la même histoire et transforment les visiteurs en clients.",
-          "items": ["Sites web et landing pages", "Rédaction orientée conversion", "Profils sociaux et plans de contenus", "Statistiques et rapports", "Maintenance et mises à jour"],
-          "for": "Les entreprises dont le site est daté, lent ou inexistant."
-        },
-        {
-          "title": "Solutions créatives et outils sur mesure",
-          "blurb": "Logiciels métiers, tableaux de bord et automatisations pensés pour la façon dont votre équipe travaille, pour passer moins de temps sur les tâches répétitives.",
-          "items": ["Logiciels internes sur mesure", "Outils métiers et tableaux de bord", "Automatisation des tâches", "Formation de votre équipe"],
-          "for": "Les équipes aux processus manuels et les entreprises qui veulent leurs propres outils."
-        },
-        {
-          "title": "Contenus générés par IA",
-          "blurb": "Quand il vous faut plus de contenus, plus vite : vidéos, visuels produits et déclinaisons générés par IA, dirigés, sélectionnés et finalisés par notre équipe.",
-          "items": ["Vidéos générées par IA", "Visuels et scènes produits par IA", "Concepts de campagne et moodboards", "Déclinaisons pour chaque format et chaque langue", "Présentateurs et voix IA, clairement signalés"],
-          "for": "L'e-commerce, les marques produits et les campagnes qui ont besoin de nombreuses versions."
-        }
-      ],
-      "waysTape": "Travailler ensemble",
-      "waysTitle": "Trois façons de <em>travailler avec nous</em>.",
-      "ways": [
-        { "title": "Un projet", "text": "Une vidéo de lancement, une refonte, une campagne ou un site web. Un périmètre clair, un calendrier et un budget validés avant de commencer." },
-        { "title": "Partenaire contenus au mois", "text": "Un volume de vidéos et de visuels chaque mois, planifié avec vous et ajusté selon ce qui fonctionne. Votre marque reste visible sans que vous ayez à courir après." },
-        { "title": "Développement sur mesure", "text": "Un outil, une application interne ou une automatisation pensés pour la façon dont votre équipe travaille, avec formation et accompagnement." }
-      ],
-      "processTape": "Notre méthode",
-      "processTitle": "Comment se déroule <em>un projet</em>."
+      "seeApproach": "Voir notre approche"
     },
     "home": {
-      "eyebrow": "Studio créatif boosté par l'IA · Vidéo · Motion · Marque · Web",
-      "title": "Nous rendons les marques <em>impossibles</em><br>à ignorer.",
-      "lead": "Eddino Creative Lab est un studio créatif boosté par l'IA, dirigé par Eddino Martino. Le montage vidéo et le motion design sont notre premier savoir-faire. Des outils d'IA nous aident à aller plus vite, à tester plus d'idées et à décliner une idée dans tous les formats, pour que votre marque soit vue, retenue et choisie.",
+      "eyebrow": "Direction créative · Présence en ligne · <span class=\"nw\">E-commerce</span>",
+      "title": "Votre présence en ligne,<br>gérée pour <em>vendre</em>.",
+      "lead": "Eddino Creative Lab est un studio digital qui gère la présence en ligne des marques et des boutiques en ligne : direction créative, contenus, réseaux sociaux, publicités, site web et e-shop. Une seule équipe, un seul plan, et une marque qui reste visible, cohérente et prête à vendre, mois après mois.",
       "cta2": "Voir notre film de marque",
-      "whatTape": "Ce que nous faisons",
-      "whatTitle": "Un seul studio pour tous les visuels dont votre marque a besoin.",
-      "reel": {
-        "tape": "Notre premier savoir-faire",
-        "title": "Montage vidéo et motion design, pensés pour <em>retenir l'attention</em>.",
-        "text": "La plupart des vidéos perdent leur public dans les premières secondes. Nous coupons, rythmons, sous-titrons et animons pour qu'on regarde jusqu'au bout et qu'on sache quoi faire ensuite. Des vidéos face caméra et témoignages aux publicités, reels, motion graphics et films de marque en 3D.",
-        "chips": ["Publicités et montages style UGC", "Face caméra et interviews", "Témoignages", "Reels et formats courts", "Motion graphics", "3D et films de marque"]
+      "marquee": [
+        "Direction créative",
+        "Gestion des réseaux sociaux",
+        "Création de contenu",
+        "Community management",
+        "Campagnes publicitaires",
+        "Sites web et e-shops",
+        "Vidéos produit",
+        "Motion design",
+        "Croissance e-commerce"
+      ],
+      "problem": {
+        "tape": "La réalité en ligne",
+        "title": "Être en ligne ne suffit <em>plus</em>.",
+        "text": "Avant d'acheter, vos clients regardent votre Instagram, votre TikTok, vos avis Google et votre site. Une page rarement mise à jour, un message resté sans réponse ou un e-shop trop lent, et ils achètent ailleurs. Les marques présentes chaque jour, avec un style clair, remportent la vente.",
+        "points": [
+          {
+            "title": "Des pages silencieuses",
+            "text": "Un compte qui publie une fois par mois laisse croire que la marque n'est plus vraiment là."
+          },
+          {
+            "title": "Des messages sans réponse",
+            "text": "Chaque commentaire ou message sans réponse, c'est un client qui part ailleurs."
+          },
+          {
+            "title": "Trop de canaux",
+            "text": "Instagram, TikTok, Facebook, pubs, site, e-shop : tout gérer demande une vraie équipe."
+          }
+        ],
+        "answerTitle": "Notre réponse : <em>une seule équipe</em> pour toute votre présence en ligne.",
+        "answerText": "Nous définissons la direction créative, puis nous planifions, créons, publions et gérons tout, de vos réseaux sociaux à votre boutique en ligne, pour que votre marque reste visible, cohérente et prête à vendre.",
+        "terms": [
+          "Direction créative",
+          "Contenus",
+          "Réseaux sociaux",
+          "Publicités",
+          "Site et e-shop"
+        ],
+        "result": "Une marque qui <em>vend en ligne</em>"
       },
-      "approach": {
-        "tape": "Notre approche",
-        "title": "Le résultat d'abord, puis tous les outils pour <em>y arriver</em>.",
-        "text": "Nous commençons par écouter, puis nous nous adaptons aux objectifs, au public et au budget de chaque marque. Vidéo, motion, design, web et contenus IA se font au même endroit, avec une équipe qui connaît votre marque.",
-        "cta": "Découvrir l'équipe",
+      "goals": {
+        "tape": "Vos objectifs",
+        "title": "Quel objectif voulez-vous atteindre <em>maintenant</em> ?",
+        "lead": "Nous ne vendons pas des services séparés. Nous mettons le bon mélange de direction créative, de contenus, de réseaux sociaux, de publicité et d'e-commerce au service de l'objectif le plus important pour votre marque en ce moment.",
+        "includesLabel": "Ce que nous mettons en œuvre",
+        "list": [
+          {
+            "stage": "Visibilité",
+            "title": "Être visible partout",
+            "text": "Une marque présente chaque jour sur les plateformes de vos clients, avec des contenus qui vous ressemblent.",
+            "includes": [
+              "Gestion des réseaux sociaux",
+              "Création de contenu",
+              "Motion design"
+            ]
+          },
+          {
+            "stage": "Image",
+            "title": "Avoir une image dont on se souvient",
+            "text": "Une direction créative claire pour tout ce que vous montrez : le style, le ton, la façon de filmer et de photographier vos produits.",
+            "includes": [
+              "Direction créative",
+              "Identité de marque",
+              "Direction artistique des shootings"
+            ]
+          },
+          {
+            "stage": "Communauté",
+            "title": "Créer confiance et communauté",
+            "text": "Des commentaires qui ont une réponse, des messages traités, de vrais avis et des vidéos produit qui transforment vos abonnés en acheteurs.",
+            "includes": [
+              "Community management",
+              "Vidéos produit",
+              "Témoignages clients"
+            ]
+          },
+          {
+            "stage": "Ventes",
+            "title": "Transformer les visites en commandes",
+            "text": "Un site ou un e-shop rapide, clair et qui facilite l'achat, sur tous les téléphones.",
+            "includes": [
+              "Sites web et e-shops",
+              "Fiches produit",
+              "Landing pages"
+            ]
+          },
+          {
+            "stage": "Publicité",
+            "title": "Rentabiliser vos pubs",
+            "text": "Des campagnes avec des créas pensées pour chaque plateforme, suivies et ajustées chaque semaine, pour que votre budget aille à ce qui fonctionne.",
+            "includes": [
+              "Campagnes publicitaires",
+              "Créas publicitaires",
+              "Suivi et rapports"
+            ]
+          },
+          {
+            "stage": "Fidélité",
+            "title": "Faire revenir vos clients",
+            "text": "Des e-mails, des offres et des lancements qui gardent votre marque en tête après la première commande.",
+            "includes": [
+              "E-mail marketing",
+              "Campagnes de lancement",
+              "Offres de fidélité"
+            ]
+          }
+        ],
+        "foot": "Vous ne savez pas par quel objectif commencer ? Nous vous le dirons après votre audit gratuit."
+      },
+      "how": {
+        "tape": "Comment ça marche",
+        "title": "Un seul plan, <em>mené chaque mois</em>.",
+        "text": "Pas une pile de services séparés. Un plan clair, géré avec vous chaque mois.",
         "steps": [
-          { "name": "Écouter", "text": "Un court appel pour comprendre votre marque, vos clients et le résultat dont vous avez besoin." },
-          { "name": "Planifier", "text": "Un plan clair et écrit : l'idée, ce que nous allons créer, le calendrier et le budget." },
-          { "name": "Créer", "text": "Montage, motion, design et production dans un seul studio, avec vos retours à chaque étape clé." },
-          { "name": "Mesurer", "text": "Nous regardons ce qui a fonctionné, gardons ce qui marche et améliorons la suite." }
+          {
+            "name": "Audit gratuit",
+            "text": "Nous regardons vos réseaux sociaux, votre site ou votre e-shop, vos pubs et vos chiffres."
+          },
+          {
+            "name": "Plan",
+            "text": "Une direction créative, une stratégie et un calendrier de contenus pour les 30 prochains jours, construits autour de votre objectif."
+          },
+          {
+            "name": "Création et gestion",
+            "text": "Nous créons les contenus, les publions, répondons à votre communauté et menons vos campagnes."
+          },
+          {
+            "name": "Mesure et amélioration",
+            "text": "Un rapport mensuel : ce qui a marché, ce qui n'a pas marché, et ce que nous faisons ensuite."
+          }
+        ]
+      },
+      "reel": {
+        "tape": "Fait dans notre studio",
+        "title": "Le savoir-faire derrière <em>chaque résultat</em>.",
+        "text": "Une présence en ligne forte commence par des contenus forts. Notre film de marque 2026 montre le niveau de direction créative, de montage, de motion et de 3D que nous apportons à chaque marque avec laquelle nous travaillons.",
+        "chips": [
+          "Direction créative",
+          "3D",
+          "Motion design",
+          "Montage",
+          "Sound design",
+          "Fait à la main"
         ]
       },
       "change": {
         "tape": "Ce qui change",
         "title": "Ce qui change quand on <em>travaille ensemble</em>.",
         "list": [
-          { "from": "Des vidéos qu'on zappe", "to": "Des vidéos qui retiennent l'attention dès la première seconde" },
-          { "from": "Publier quand on a le temps", "to": "Un plan de contenus qui tourne chaque semaine" },
-          { "from": "Un logo et quelques modèles", "to": "Une marque reconnue en une seconde" },
-          { "from": "Un site qui existe, sans plus", "to": "Un site qui transforme les visiteurs en conversations" },
-          { "from": "Des heures perdues sur des tâches répétitives", "to": "Des outils qui rendent du temps à votre équipe" }
-        ],
-        "facts": "À ce jour : des dizaines de marques et de créateurs, des milliers de projets livrés, en français et en anglais."
-      },
-      "aiDriven": {
-        "tape": "Boosté par l'IA, fait par des humains",
-        "title": "Le savoir-faire créatif, à la vitesse de <em>l'IA</em>.",
-        "text": "Les marques ont besoin de plus de contenus, dans plus de formats, plus vite que jamais. Nous associons le goût humain à des outils d'IA à chaque étape : la recherche, les scripts, le montage, les déclinaisons et les tests. Vous obtenez un travail soigné, livré au rythme des réseaux sociaux.",
-        "points": [
           {
-            "title": "Livraison plus rapide",
-            "text": "L'IA prend en charge les tâches répétitives, pour que vos montages et visuels arrivent plus tôt."
+            "from": "Des pages qui publient une fois par mois",
+            "to": "Une marque présente chaque jour"
           },
           {
-            "title": "Plus d'idées testées",
-            "text": "Plusieurs accroches, montages et visuels pour chaque idée, pour trouver ce qui parle à votre audience."
+            "from": "Un style différent sur chaque canal",
+            "to": "Une direction créative claire partout"
           },
           {
-            "title": "Tous les formats couverts",
-            "text": "Une idée déclinée dans chaque taille, durée et langue dont vos canaux ont besoin."
+            "from": "Des messages laissés sans réponse",
+            "to": "Chaque commentaire et chaque message traités"
+          },
+          {
+            "from": "Une boutique avec des visites mais peu de commandes",
+            "to": "Un e-shop pensé pour vendre"
+          },
+          {
+            "from": "Deviner ce qui marche",
+            "to": "Des chiffres clairs et des prochaines étapes chaque mois"
           }
         ],
-        "marquee": [
-          "Montage vidéo",
-          "Motion design",
-          "3D",
-          "Identité de marque",
-          "Sites web",
-          "Contenus boostés par l'IA",
-          "Automatisation créative",
-          "Publicités qui convertissent"
-        ]
-      },
-      "ai": {
-        "tape": "Quand il faut plus, plus vite",
-        "title": "Des contenus générés par IA, <em>dirigés par des humains</em>.",
-        "text": "Pour les marques qui ont besoin de beaucoup de contenus ou de nombreuses versions, nous ajoutons à notre savoir-faire des vidéos et visuels générés par IA. Chaque pièce est dirigée, sélectionnée et finalisée par notre équipe, et vous savez toujours ce qui a été fait avec l'IA.",
-        "items": [
-          { "title": "Vidéos générées par IA", "text": "Des vidéos courtes et des visuels animés pour les réseaux sociaux, les publicités et les présentations." },
-          { "title": "Visuels produits par IA", "text": "Votre produit dans de nouveaux décors et saisons, à partir d'une seule bonne photo." },
-          { "title": "Des versions pour chaque plateforme", "text": "Une idée déclinée dans chaque format, taille et langue, prête à être testée." }
-        ],
-        "note": "Nous ne présentons jamais des personnes générées par IA comme de vrais clients, et nous n'utilisons jamais le visage ou la voix de quelqu'un sans son accord."
+        "facts": "À ce jour : des dizaines de marques et de créateurs, des milliers de projets livrés, en français et en anglais."
       },
       "faq": {
         "tape": "Questions",
         "title": "Les questions que les marques <em>nous posent</em>.",
         "items": [
-          { "q": "Vos vidéos sont-elles faites avec l'IA ?", "a": "Nos vidéos sont montées et animées par des humains. Notre film de marque, par exemple, a été conçu et animé en 3D au studio. Nous utilisons l'IA seulement quand elle est utile, pour des visuels supplémentaires, des versions dans d'autres langues, ou quand vous demandez des contenus générés par IA, et nous vous le disons toujours." },
-          { "q": "À qui appartiennent les contenus créés ?", "a": "Une fois le projet réglé, les fichiers finaux sont à vous pour votre marque. Pour les contenus générés par IA, nous utilisons uniquement des outils dont les conditions autorisent l'usage commercial." },
-          { "q": "Travaillez-vous avec des marques hors de Madagascar ?", "a": "Oui. Nous travaillons à distance avec des marques et des créateurs dans d'autres pays, en français et en anglais. Les appels, les validations et les livraisons se font en ligne." },
-          { "q": "En combien de temps livrez-vous ?", "a": "Cela dépend du projet. Un montage vidéo ou des contenus sociaux peuvent prendre quelques jours ; une identité de marque, un film de marque ou un site web, quelques semaines. Le calendrier figure dans le plan avant de commencer." },
-          { "q": "De quoi avez-vous besoin pour commencer ?", "a": "D'une courte discussion sur votre marque et votre objectif. Si vous avez des rushs, un logo, des photos ou des exemples que vous aimez, envoyez-les. Si vous n'avez encore rien, ce n'est pas un problème : nous pouvons partir de zéro." },
-          { "q": "Pouvez-vous travailler avec notre marque actuelle ?", "a": "Oui. Nous pouvons garder votre identité telle quelle et produire des vidéos et contenus avec, la rafraîchir, ou la reconstruire si elle vous freine." }
+          {
+            "q": "Que comprend la gestion de notre présence en ligne ?",
+            "a": "Tout ce qui garde votre marque visible et active en ligne : stratégie, création de contenus, publication sur vos réseaux sociaux, réponses aux commentaires et aux messages, campagnes publicitaires et mises à jour de votre site ou de votre e-shop. Nous adaptons le mélange à vos objectifs et à votre budget."
+          },
+          {
+            "q": "Qu'est-ce que la direction créative, et en avons-nous besoin ?",
+            "a": "La direction créative, c'est l'idée directrice derrière tout ce que montre votre marque : le style, le ton, les couleurs, la façon de filmer et de photographier vos produits. Grâce à elle, chaque post, chaque pub et chaque page ressemble à la même marque, ce qui vous rend reconnaissable et inspire confiance. Nous la définissons avec vous au départ, puis nous veillons à la cohérence de chaque contenu."
+          },
+          {
+            "q": "Travaillez-vous avec des marques e-commerce ?",
+            "a": "Oui. Nous accompagnons les boutiques en ligne sur Shopify, WooCommerce ou leur propre site : contenus produit, publicités, fiches produit et e-shop. Nous travaillons aussi avec des entreprises de services, des créateurs et des marques locales qui veulent une présence en ligne plus forte."
+          },
+          {
+            "q": "Gérez-vous aussi les publicités ?",
+            "a": "Oui. Nous pouvons créer et gérer vos campagnes Meta et TikTok, ou travailler main dans la main avec votre media buyer si vous en avez déjà un. Les comptes publicitaires restent à votre nom."
+          },
+          {
+            "q": "En combien de temps peut-on commencer ?",
+            "a": "Après l'audit gratuit, vous recevez votre plan en quelques jours. Les premiers contenus sont généralement en ligne sous une à deux semaines, selon ce dont nous avons besoin (accès, produits, fichiers de marque)."
+          },
+          {
+            "q": "Combien ça coûte ?",
+            "a": "Cela dépend de vos canaux et du volume de contenus. Nous travaillons en formule mensuelle ou en projet ponctuel (un lancement, un site, un e-shop), et vous recevez un devis clair après l'audit gratuit, sans engagement."
+          },
+          {
+            "q": "Utilisez-vous l'IA ?",
+            "a": "Parfois, comme un outil pour aller plus vite, jamais à la place des humains. La direction créative, l'écriture, le montage et le rendu final sont faits par notre équipe, et notre film de marque est entièrement fait à la main."
+          },
+          {
+            "q": "Travaillez-vous avec des marques hors de Madagascar ?",
+            "a": "Oui. Nous sommes basés à Madagascar et travaillons avec des marques du monde entier, entièrement en ligne, en français et en anglais."
+          }
         ]
       },
-      "ctaTitle": "Faisons briller votre marque, <em>naturellement</em>.",
-      "ctaButton": "Nous contacter"
+      "ctaTitle": "Prêt à faire grandir votre <em>marque en ligne</em> ?",
+      "ctaButton": "Demander un audit gratuit"
+    },
+    "approach": {
+      "tape": "Notre approche",
+      "title": "Une seule équipe pour <em>toute votre présence en ligne</em>.",
+      "lead": "Direction créative, contenus, gestion et e-commerce travaillent ensemble. Chaque mois, nous apprenons ce qui fonctionne pour votre marque, et nous en faisons davantage.",
+      "system": {
+        "tape": "Le système",
+        "title": "Quatre étapes, <em>une seule boucle</em>.",
+        "parts": [
+          {
+            "name": "Planifier",
+            "text": "Nous auditons votre présence, étudions votre audience et vos concurrents, et construisons un plan et un calendrier de contenus mensuels.",
+            "items": [
+              "Audit de présence",
+              "Audience et concurrents",
+              "Calendrier de contenus"
+            ]
+          },
+          {
+            "name": "Créer",
+            "text": "Direction créative, vidéo, visuels, motion design et identité de marque, le tout fait dans un seul studio, à votre image.",
+            "items": [
+              "Direction créative",
+              "Vidéo et motion design",
+              "Visuels et identité"
+            ]
+          },
+          {
+            "name": "Gérer",
+            "text": "Nous publions, répondons aux commentaires et aux messages, et menons vos campagnes publicitaires, chaque semaine.",
+            "items": [
+              "Gestion des réseaux sociaux",
+              "Community management",
+              "Campagnes publicitaires"
+            ]
+          },
+          {
+            "name": "Développer",
+            "text": "Nous améliorons votre site et votre e-shop, lisons les chiffres et décidons des prochaines étapes avec vous.",
+            "items": [
+              "Site et e-shop",
+              "Rapport mensuel",
+              "Prochaines étapes"
+            ]
+          }
+        ],
+        "loop": "Chaque mois, la boucle recommence, un peu plus intelligente."
+      },
+      "monthly": {
+        "tape": "Chaque mois",
+        "title": "Ce que vous recevez <em>chaque mois</em>.",
+        "list": [
+          "Une stratégie et un calendrier de contenus mensuels",
+          "Une direction créative pour chaque campagne et chaque shooting",
+          "Des posts, des stories et des vidéos courtes, publiés pour vous",
+          "Des réponses aux commentaires et aux messages",
+          "Des campagnes publicitaires et des mises à jour de votre site ou de votre e-shop",
+          "Un rapport avec les chiffres, les leçons et les prochaines étapes"
+        ],
+        "note": "Le mélange exact dépend de votre objectif et de vos canaux, et nous l'ajustons chaque mois."
+      },
+      "waysTape": "Travailler ensemble",
+      "waysTitle": "Commencez là où c'est <em>logique pour vous</em>.",
+      "ways": [
+        {
+          "title": "Présence en ligne",
+          "text": "Vos réseaux sociaux gérés chaque mois : direction créative, contenus, publication et communauté, pour les marques qui veulent être vues et retenues."
+        },
+        {
+          "title": "Croissance e-commerce",
+          "text": "Pour les boutiques en ligne : contenus produit, publicités, fiches produit et améliorations de l'e-shop, menés comme un seul plan pour vendre plus."
+        },
+        {
+          "title": "Lancement ou refonte",
+          "text": "Une nouvelle marque, un site, un e-shop ou un produit : direction créative, identité, pages et contenus de lancement, prêts en quelques semaines."
+        }
+      ],
+      "processTape": "Comment on démarre",
+      "processTitle": "De l'audit gratuit aux <em>premiers résultats</em>.",
+      "where": {
+        "tape": "Où nous intervenons",
+        "title": "Partout où vos clients <em>vous trouvent</em>.",
+        "text": "Nous gérons les endroits où votre marque est vue, comparée et choisie.",
+        "items": [
+          {
+            "title": "Réseaux sociaux",
+            "text": "Instagram, TikTok, Facebook, LinkedIn et YouTube : planifiés, publiés et animés."
+          },
+          {
+            "title": "Publicités",
+            "text": "Campagnes Meta, TikTok et Google, avec des créas pensées pour chaque plateforme."
+          },
+          {
+            "title": "Site et e-shop",
+            "text": "Shopify, WooCommerce ou un site sur mesure : des pages rapides, claires et qui vendent."
+          }
+        ]
+      }
     },
     "lab": {
-      "tape": "Labo de brief",
-      "title": "Essayez le <em>labo de brief</em>.",
-      "intro": "Choisissez votre secteur et votre objectif. Le plan change selon vos choix : c'est le type de campagne que nous construirions pour vous.",
+      "tape": "Plan de croissance",
+      "title": "Votre <em>plan de croissance</em> en 10 secondes.",
+      "intro": "Choisissez votre secteur et votre objectif. Le plan change selon vos choix : c'est le type de plan que nous construirions pour votre marque.",
       "sectorLabel": "Votre secteur",
       "goalLabel": "Votre objectif",
       "planFor": "Plan pour",
       "rows": {
-        "idea": "L'idée",
-        "video": "La vidéo",
+        "idea": "L'angle",
+        "video": "Les vidéos",
         "visuals": "Visuels et motion",
-        "mix": "Le mix de contenus",
-        "where": "Où ça tourne",
+        "mix": "Mix de contenus",
+        "where": "Où c'est diffusé",
         "measure": "Ce que nous mesurons"
       },
-      "note": "C'est un point de départ. Un vrai plan se construit avec vous, à partir de votre marque et de votre public.",
+      "note": "C'est un point de départ. Votre vrai plan se construit avec vous, à partir de vos produits, de vos clients et de vos chiffres.",
       "cta": "Construisons le vrai ensemble",
       "sectors": [
         {
-          "name": "Beauté et soin",
-          "visuals": "Gros plans produits, plans de textures et motion graphics, avec des déclinaisons de teintes et d'emballages",
+          "name": "Beauté et soins",
+          "visuals": "Gros plans de textures, avant/après, routines en mouvement et déclinaisons de teintes",
           "ideas": [
-            "Une série de révélation : le nouveau produit apparaît dans les rituels quotidiens de vos clientes, un matin à la fois.",
-            "Une signature visuelle reconnaissable au premier regard, répétée sur chaque post, publicité et emballage.",
-            "Des démonstrations courtes et honnêtes qui répondent à la question qui freine l'achat."
+            "Un compte à rebours vers la nouvelle formule, puis une révélation au cœur d'une vraie routine du matin.",
+            "Cinq accroches pour un seul produit : la texture, le résultat, le prix, la routine, l'avis client.",
+            "De vraies routines et des gros plans honnêtes qui répondent à la question : est-ce que ça marche vraiment ?",
+            "Une série hebdomadaire de routines que vos abonnés enregistrent et reviennent voir."
           ]
         },
         {
-          "name": "Alimentation et boissons",
-          "visuals": "Scènes produits appétissantes, menus et emballages animés, versions saisonnières d'un même plat ou d'une même boisson",
+          "name": "Mode et accessoires",
+          "visuals": "Visuels lookbook, vidéos d'essayage, coloris et flat lays stylisés",
           "ideas": [
-            "Le goûter avant d'y goûter : des vidéos lentes, en gros plan et sensorielles qui rendent le nouveau produit impossible à manquer.",
-            "Un moment de la journée que votre marque s'approprie, montré encore et encore jusqu'à ce qu'on pense à vous à ce moment-là.",
-            "Des offres et des formules montrées en mouvement, chacune avec une vraie raison de commander aujourd'hui."
+            "Une campagne de drop : teasers, coulisses, puis la révélation avec une date limite claire.",
+            "Une pièce portée de trois façons dans chaque pub, pour que chaque client puisse se l'imaginer.",
+            "Des vidéos d'essayage qui montrent honnêtement les tailles, les matières et la coupe.",
+            "Des idées de tenues chaque semaine, construites autour de vos meilleures ventes."
           ]
         },
         {
-          "name": "Tourisme et hôtellerie",
-          "visuals": "Films de destination, visuels de chambres et d'expériences, cartes animées et images de campagnes saisonnières",
+          "name": "Food et boissons",
+          "visuals": "Gros plans appétissants, boissons versées au ralenti, packagings animés et versions de saison",
           "ideas": [
-            "La bande-annonce du séjour : l'expérience racontée comme un court-métrage, de l'arrivée au dernier coucher de soleil.",
-            "Des cartes postales de chez vous : une série qu'on enregistre pour son prochain voyage.",
-            "Séjours et formules présentés étape par étape, avec une façon simple de réserver à la fin."
+            "Goûter avant de goûter : des vidéos lentes et sensorielles pour la nouvelle saveur.",
+            "Des accroches construites sur l'envie, les moments de la journée et les offres groupées.",
+            "Les coulisses : d'où ça vient, comment c'est fait, qui le fait.",
+            "Une série hebdomadaire de recettes ou d'accords avec vos produits."
           ]
         },
         {
-          "name": "Mode et lifestyle",
-          "visuals": "Visuels de lookbook, montages rythmés, coloris et décors de campagne",
+          "name": "Maison et déco",
+          "visuals": "Produits mis en scène dans de vraies pièces, rendus 3D et espaces avant/après",
           "ideas": [
-            "Un compte à rebours avant la sortie : vidéos teasers, coulisses, puis la révélation.",
-            "Un style qu'on reconnaît d'un bout à l'autre du fil d'actualité, construit sur une règle visuelle forte.",
-            "Chaque pièce stylée de trois façons, pour que chaque client s'imagine la porter."
+            "Le produit révélé dans une transformation de pièce, du vide au résultat final.",
+            "Des pubs problème et solution : le désordre, le produit, le résultat.",
+            "Des visites de pièces et des gros plans qui montrent les matières et la qualité.",
+            "Des conseils déco chaque semaine pour que vos produits fassent partie des idées de chaque saison."
           ]
         },
         {
-          "name": "Tech et services",
-          "visuals": "Animations explicatives, maquettes d'interface, icônes 3D et schémas",
+          "name": "Santé et bien-être",
+          "visuals": "Visuels produit épurés, vidéos de routine et animations explicatives",
           "ideas": [
-            "Le problème en 5 secondes, la solution en 15 : des vidéos de lancement qui expliquent sans jargon.",
-            "De courtes prises de parole de vos experts, montées pour être claires, humaines et faciles à partager.",
-            "Des démos courtes qui montrent un résultat à la fois, chacune avec une prochaine étape claire."
+            "Un défi de 30 jours qui lance le produit avec votre communauté.",
+            "Des pubs qui expliquent le bénéfice en une phrase claire, puis montrent la routine.",
+            "Des explications d'experts et des histoires de clients, toujours honnêtes sur les résultats.",
+            "Une série hebdomadaire de conseils courts et utiles autour de vos produits."
           ]
         },
         {
-          "name": "Commerce local",
-          "visuals": "Visuels de boutique et de produits, affiches d'offres animées, versions saisonnières et pour les fêtes",
+          "name": "Produits et services digitaux",
+          "visuals": "Maquettes d'interface, vidéos explicatives animées, icônes 3D et écrans de résultats",
           "ideas": [
-            "Une révélation de quartier : l'ouverture ou le nouveau produit montré à travers ceux qui le font.",
-            "Les visages et les histoires derrière le comptoir, pour qu'on sache à qui l'on achète.",
-            "Des offres de la semaine pensées comme une série reconnaissable, faciles à repérer et à partager."
+            "Une semaine de lancement avec démos en direct, compte à rebours et offres de lancement.",
+            "Le problème en 5 secondes, la solution en 15 : des pubs qui expliquent sans jargon.",
+            "Des études de cas et des captures d'écran qui montrent le résultat étape par étape.",
+            "Des conseils chaque semaine qui prouvent votre expertise et apportent de nouveaux prospects."
           ]
         }
       ],
       "goals": [
         {
-          "name": "Lancer une nouveauté",
-          "video": "Un film de lancement de 15 à 30 secondes, plus des formats verticaux pour les reels et stories",
-          "mix": "Teasers, révélation, puis preuves et réponses aux premières questions",
-          "where": "Instagram, TikTok, Facebook, votre site web et WhatsApp",
-          "measure": "Portée, inscriptions ou précommandes, coût par résultat"
+          "name": "Lancer un produit",
+          "video": "Un teaser, une révélation et une démo, montés pour les Reels, TikTok et les pubs",
+          "mix": "Des teasers avant le lancement, la révélation le jour J, des preuves et des avis ensuite",
+          "where": "Reels, TikTok, pubs Meta, votre boutique et vos e-mails",
+          "measure": "Inscriptions à la liste d'attente, ventes de la semaine de lancement et coût par commande"
         },
         {
-          "name": "Se faire connaître",
-          "video": "Un format vidéo récurrent que votre public apprend à reconnaître",
-          "mix": "3 à 5 publications par semaine mêlant vidéo, visuels et stories",
-          "where": "Instagram, TikTok et Facebook, plus LinkedIn quand c'est pertinent",
-          "measure": "Vues, temps de visionnage, enregistrements et partages, croissance de l'audience"
+          "name": "Vendre plus en ligne",
+          "video": "Des pubs courtes et des vidéos produit, chacune avec une accroche différente",
+          "mix": "Pubs, fiches produit et offres qui travaillent ensemble",
+          "where": "Pubs Meta et TikTok, votre e-shop, puis retargeting",
+          "measure": "Commandes, taux de conversion, coût par commande et retour sur dépenses publicitaires"
         },
         {
-          "name": "Vendre plus",
-          "video": "Des publicités courtes avec une accroche dans les 3 premières secondes, testées en plusieurs versions",
-          "mix": "Publicités, démos produits, offres et réponses aux objections",
-          "where": "Publicités sur les réseaux sociaux, votre site ou boutique en ligne, WhatsApp Business",
-          "measure": "Clics, taux de conversion, coût par vente, retour sur dépenses publicitaires"
+          "name": "Inspirer confiance",
+          "video": "Démos, avis style UGC et coulisses",
+          "mix": "La preuve d'abord : avis, démos, avant/après, l'histoire du fondateur",
+          "where": "Fiches produit, Reels, TikTok et pubs de retargeting",
+          "measure": "Taux d'ajout au panier, taux de conversion et visiteurs qui reviennent"
+        },
+        {
+          "name": "Grandir sur les réseaux",
+          "video": "Un lot hebdomadaire de vidéos courtes dans le style de votre marque",
+          "mix": "Pédagogie, produit, communauté et offres, planifiés un mois à l'avance",
+          "where": "Instagram, TikTok, Facebook et LinkedIn",
+          "measure": "Abonnés, portée, engagement et messages reçus"
         }
       ]
     },
     "work": {
-      "tape": "Nos réalisations",
-      "title": "Qui nous sommes, <em>en mouvement</em>",
-      "lead": "Notre film de marque 2026, puis ce que nous créons le plus. Pour des exemples dans votre secteur, demandez-nous : nous vous enverrons les projets qui comptent pour vous.",
-      "ctaTitle": "Envie de voir notre travail de plus près ?",
-      "ctaText": "Demandez un échantillon de notre travail : nous vous enverrons des exemples choisis pour votre projet.",
-      "ctaButton": "Demander un échantillon de notre travail",
+      "tape": "Nos projets",
+      "title": "Des contenus faits <em>pour vendre</em>.",
+      "lead": "Notre film de marque montre notre savoir-faire. Plus bas, ce que nous créons et gérons pour les marques en ligne. Pour des exemples dans votre secteur, demandez-nous : nous vous enverrons ceux qui comptent pour vous.",
+      "ctaTitle": "Envie d'exemples dans votre secteur ?",
+      "ctaText": "Dites-nous ce que vous vendez et nous vous enverrons des exemples choisis pour votre marque.",
+      "ctaButton": "Demander des exemples",
       "ctaWhatsapp": "Ou écrivez-nous sur WhatsApp",
-      "framesTape": "Images du film",
-      "frames": ["Objets 3D sur fond magenta", "Le crayon Design with Passion", "Des rubans qui portent nos messages", "Des solutions créatives pour les marques modernes"],
-      "mostTape": "Ce que nous créons le plus",
-      "mostTitle": "Du premier montage à la <em>dernière image</em>.",
+      "framesTape": "Images de notre film de marque",
+      "frames": [
+        "Objets 3D sur fond magenta",
+        "Le crayon Design with Passion",
+        "Des rubans qui portent nos messages",
+        "Des solutions créatives pour les marques modernes"
+      ],
+      "mostTape": "Ce que nous créons et gérons",
+      "mostTitle": "Chaque contenu fait pour <em>un objectif</em>.",
       "most": [
-        { "title": "Publicités vidéo et montages style UGC", "text": "Des publicités courtes construites autour d'une accroche, d'un produit et d'une action claire, pour les réseaux sociaux et les campagnes payantes." },
-        { "title": "Témoignages et vidéos face caméra", "text": "Des interviews et des vidéos d'experts montées serrées, avec sous-titres et rythme pour qu'on les regarde jusqu'au bout." },
-        { "title": "3D et motion design", "text": "Logos animés, motion graphics, visuels produits et films de marque comme celui ci-dessus." },
-        { "title": "Identités et présentations de marque", "text": "Des logos, des systèmes visuels et des présentations qui donnent à une entreprise l'image sérieuse qu'elle mérite." },
-        { "title": "Sites web et outils", "text": "Sites web, landing pages et outils sur mesure pour les marques et les entreprises." },
-        { "title": "Contenus générés par IA", "text": "Vidéos, scènes produits et séries de contenus créés avec l'IA quand une marque a besoin de nombreuses versions, finalisés à la main." }
+        {
+          "title": "Direction créative et identité",
+          "text": "L'idée, le style et le ton derrière votre marque : logos, couleurs, univers visuels et direction artistique des shootings."
+        },
+        {
+          "title": "Contenus pour les réseaux sociaux",
+          "text": "Des posts, des stories et des vidéos courtes planifiés chaque mois et adaptés à chaque plateforme."
+        },
+        {
+          "title": "Créas publicitaires",
+          "text": "Des pubs courtes construites autour d'une accroche, d'un produit et d'une action claire, dans tous les formats."
+        },
+        {
+          "title": "Vidéos produit",
+          "text": "Démos, unboxings et gros plans qui montrent ce que fait votre produit et pourquoi il vaut le coup."
+        },
+        {
+          "title": "Motion design et 3D",
+          "text": "Visuels animés, rendus 3D et films de marque comme celui ci-dessus."
+        },
+        {
+          "title": "Sites web et e-shops",
+          "text": "Des sites et des boutiques en ligne rapides et clairs, avec des fiches produit pensées pour vendre."
+        }
       ],
       "projectsTape": "Projets choisis",
       "projects": [
@@ -791,65 +1226,87 @@ window.EDDINO_CONTENT = {
       "tape": "À propos",
       "title": "Qui nous sommes",
       "tape1": "1 — Qui nous sommes",
-      "lead": "Eddino Creative Lab est un studio créatif dirigé par <strong>Eddino Martino</strong>, artiste visuel digital doté d'une solide expérience en montage vidéo, motion design et création visuelle, et d'un regard sûr sur ce qui rend une marque mémorable.",
-      "body": "Nous aidons les marques, les créateurs et les entreprises à se faire remarquer et à grandir, en français et en anglais. Nous avons déjà travaillé avec des dizaines de créateurs et de marques, et produit des milliers de projets.",
-      "body2": "En 2026, nous avons ouvert un nouveau chapitre : la vidéo, le motion et le design travaillent désormais main dans la main avec les sites web, les outils sur mesure et les contenus générés par IA, autour d'une seule question : de quel résultat cette marque a-t-elle besoin ?",
+      "lead": "Eddino Creative Lab est un studio digital dirigé par <strong>Eddino Martino</strong>, artiste visuel numérique et directeur créatif, avec une solide expérience en montage vidéo, en motion design et en création visuelle.",
+      "body": "Nous avons commencé par monter des pubs, des témoignages et des vidéos de marque pour des créateurs et des entreprises : des dizaines de créateurs et de marques et des milliers de projets à ce jour. En chemin, nous avons appris ce qui fait qu'on s'arrête, qu'on fait confiance et qu'on achète.",
+      "body2": "Aujourd'hui, nous gérons la présence en ligne des marques et des boutiques en ligne : direction créative, contenus, réseaux sociaux, publicités, sites web et e-shops, pris en charge par une seule équipe et construits autour d'une question : qu'est-ce qui fera grandir cette marque en ligne ?",
       "caption": "Eddino Martino · Fondateur",
       "tape2": "2 — Ce qui nous distingue",
       "pillars": [
-        { "title": "La vidéo et le motion au cœur", "text": "Le montage et l'animation sont notre premier savoir-faire. Nous savons ce qui fait qu'on s'arrête, qu'on regarde et qu'on se souvient." },
-        { "title": "Flexibles par nature", "text": "Nous nous adaptons aux objectifs, au budget et au calendrier de chaque client, du premier brief à la livraison finale." },
-        { "title": "Le résultat avant la décoration", "text": "Chaque création est pensée pour être comprise d'un coup d'œil, retenue longtemps après, et faire bouger vos chiffres." }
+        {
+          "title": "Un savoir-faire qui arrête le scroll",
+          "text": "Le montage vidéo et le motion design sont notre premier métier. Nous savons ce qui retient l'attention, seconde après seconde."
+        },
+        {
+          "title": "Une direction créative claire",
+          "text": "Chaque post, chaque pub et chaque page suivent la même idée et le même style, pour que votre marque soit reconnue au premier coup d'œil."
+        },
+        {
+          "title": "Une seule équipe, les résultats d'abord",
+          "text": "Direction créative, contenus, réseaux sociaux, publicités et e-shop dans une seule équipe, avec un chiffre à faire bouger et un rapport chaque mois."
+        }
       ],
-      "quote": "En réunissant <em>vidéo</em>, <em>design</em> et <em>présence digitale</em>, nous aidons les marques à <em>se démarquer naturellement</em> dans un monde digital qui va vite.",
+      "quote": "Nous réunissons <em>direction créative</em>, <em>contenus</em> et <em>e-commerce</em> pour que les marques <em>grandissent en ligne</em>, naturellement.",
       "noteTape": "Un mot d'Eddino",
-      "note": "J'ai commencé comme artiste visuel digital : montage, design, motion. Au fil des années, j'ai vu la même chose encore et encore : des marques avec de bons produits que personne ne remarquait. Une bonne vidéo et un bon design changent cela. C'est pour cela que j'ai créé Eddino Creative Lab : un studio qui pense d'abord à vos résultats, puis utilise tous les outils, du crayon à la 3D et à l'IA, pour y arriver.",
+      "note": "J'ai commencé comme artiste visuel numérique : montage, design, motion. Au fil des années, j'ai vu la même chose encore et encore : des marques avec de bons produits que personne ne remarquait en ligne. Une direction créative claire, des contenus forts et une présence bien gérée changent cela. C'est pour cela que j'ai créé Eddino Creative Lab : un studio qui pense d'abord à votre croissance, puis utilise tous les outils, du crayon à la 3D, pour y arriver.",
       "noteSign": "Eddino Martino, fondateur",
-      "where": "Basés à Madagascar, au service des marques et des créateurs partout, entièrement en ligne si besoin."
+      "where": "Basés à Madagascar, au service des marques partout dans le monde, entièrement en ligne."
     },
     "contact": {
       "tape": "Contact",
-      "title": "Créons quelque chose de <em>grand</em> ensemble.",
-      "lead": "Parlez-nous de votre marque, de votre projet et de vos délais. Nous répondons sous quelques jours ouvrés, en français ou en anglais.",
+      "title": "Faisons grandir votre <em>marque en ligne</em>.",
+      "lead": "Parlez-nous de votre marque, de votre présence en ligne actuelle et de votre objectif. Nous répondons sous quelques jours ouvrés pour organiser votre audit gratuit, en français ou en anglais.",
       "hello": "Dites bonjour",
-      "line": "Vidéo · Motion · Identité · Web · Contenus IA",
-      "chips": ["Montage vidéo", "Motion design", "Identité de marque", "Présence web"],
+      "line": "Direction créative, présence en ligne et e-commerce",
+      "chips": [
+        "Direction créative",
+        "Réseaux sociaux",
+        "Publicités",
+        "Sites et e-shops"
+      ],
       "name": "Votre nom",
       "email": "E-mail",
-      "company": "Marque ou entreprise (facultatif)",
-      "needs": "Comment pouvons-nous vous aider ?",
-      "needsList": ["Montage vidéo", "Motion design et 3D", "Identité et design", "Site web", "Outils sur mesure", "Contenus générés par IA", "Je ne sais pas encore"],
-      "message": "Parlez-nous de votre projet",
-      "messagePh": "Votre marque, votre objectif, vos délais…",
+      "company": "Votre site, e-shop ou Instagram (facultatif)",
+      "needs": "Quel est votre objectif principal ?",
+      "needsList": [
+        "Gérer nos réseaux sociaux",
+        "Direction créative ou refonte",
+        "Vendre plus en ligne",
+        "Des pubs rentables",
+        "Un site ou un e-shop",
+        "Lancer une marque ou un produit",
+        "Je ne sais pas encore"
+      ],
+      "message": "Parlez-nous de votre marque",
+      "messagePh": "Ce que vous vendez, où vous êtes présents en ligne, votre objectif…",
       "send": "Envoyer le message",
       "sending": "Envoi en cours…",
       "sent": "Message envoyé",
       "success": "Merci ! Nous répondrons à {email} sous quelques jours ouvrés.",
-      "invalid": "Indiquez votre nom, un e-mail valide et quelques mots sur votre projet.",
+      "invalid": "Indiquez votre nom, un e-mail valide et quelques mots sur votre marque.",
       "error": "Le message n'a pas pu être envoyé. Vérifiez votre connexion et réessayez, ou écrivez-nous sur WhatsApp.",
       "nextTitle": "Et ensuite ?",
       "next": [
         "Nous lisons votre message et répondons sous quelques jours ouvrés.",
-        "Nous organisons un court appel pour comprendre votre marque et votre objectif.",
-        "Vous recevez un plan clair avec le calendrier et le budget."
+        "Nous organisons un appel d'audit gratuit pour regarder votre marque, vos réseaux sociaux et votre site ou votre e-shop.",
+        "Vous recevez un plan et un devis clair, sans engagement."
       ]
     },
     "blog": {
       "tape": "Blog",
       "title": "Points de <em>vue</em> & articles",
-      "lead": "Articles et points de vue de notre studio sur la vidéo, le motion design, la marque et ce qui donne des résultats.",
+      "lead": "Des idées sur la direction créative, le contenu, les réseaux sociaux, la publicité et l'e-commerce, par notre studio.",
       "empty": "Pas encore d'articles. Les premiers arrivent très bientôt.",
       "readMore": "Lire l'article",
       "back": "Retour au blog",
       "minutes": "min de lecture",
-      "ctaTitle": "Envie de cette réflexion pour <em>votre marque</em> ?",
-      "ctaButton": "Nous contacter"
+      "ctaTitle": "Envie de cette approche pour <em>votre marque</em> ?",
+      "ctaButton": "Demander un audit gratuit"
     },
     "privacy": {
       "tape": "Confidentialité",
       "title": "Votre <em>confidentialité</em>",
       "updated": "Dernière mise à jour : décembre 2026",
-      "body": "<h2>Ce que nous collectons</h2><p>Quand vous envoyez le formulaire de contact, nous recevons votre nom, votre adresse e-mail, le nom de votre marque si vous l'indiquez, les services choisis et votre message. Le formulaire nous est transmis par Formspree, un service de formulaires. Nous utilisons ces informations uniquement pour vous répondre et préparer une proposition.</p><h2>Mesure des visites</h2><p>Ce site utilise Google Analytics pour compter les visites et voir quelles pages sont utiles. Il collecte des informations techniques comme les pages vues, le type d'appareil et le pays approximatif, au moyen de cookies. Il ne nous dit pas qui vous êtes.</p><h2>Vos réglages</h2><p>Vos choix de langue et de mode clair ou sombre sont enregistrés dans votre navigateur pour que le site s'en souvienne. Ils ne nous sont pas envoyés.</p><h2>WhatsApp et e-mail</h2><p>Si vous nous écrivez sur WhatsApp ou par e-mail, votre message est géré par ces services et conservé dans notre messagerie pour suivre la conversation.</p><h2>Durée de conservation</h2><p>Nous gardons les messages le temps nécessaire pour vous répondre et suivre notre collaboration. Vous pouvez à tout moment nous demander de consulter, corriger ou supprimer les informations vous concernant.</p><h2>Contact</h2><p>Pour toute question sur vos informations, écrivez à <a href=\"mailto:contact@eddinocreativelab.com\">contact@eddinocreativelab.com</a>.</p>"
+      "body": "<h2>Ce que nous collectons</h2><p>Quand vous envoyez le formulaire de contact, nous recevons votre nom, votre adresse e-mail, le lien de votre site, de votre e-shop ou de vos réseaux sociaux si vous l'ajoutez, les objectifs que vous avez choisis et votre message. Le formulaire nous est transmis par Formspree, un service de formulaires. Nous utilisons ces informations uniquement pour vous répondre et préparer une proposition.</p><h2>Mesure des visites</h2><p>Ce site utilise Google Analytics pour compter les visites et voir quelles pages sont utiles. Il collecte des informations techniques comme les pages vues, le type d'appareil et le pays approximatif, au moyen de cookies. Il ne nous dit pas qui vous êtes.</p><h2>Vos réglages</h2><p>Vos choix de langue et de mode clair ou sombre sont enregistrés dans votre navigateur pour que le site s'en souvienne. Ils ne nous sont pas envoyés.</p><h2>WhatsApp et e-mail</h2><p>Si vous nous écrivez sur WhatsApp ou par e-mail, votre message est géré par ces services et conservé dans notre messagerie pour suivre la conversation.</p><h2>Durée de conservation</h2><p>Nous gardons les messages le temps nécessaire pour vous répondre et suivre notre collaboration. Vous pouvez à tout moment nous demander de consulter, corriger ou supprimer les informations vous concernant.</p><h2>Contact</h2><p>Pour toute question sur vos informations, écrivez à <a href=\"mailto:contact@eddinocreativelab.com\">contact@eddinocreativelab.com</a>.</p>"
     },
     "notfound": {
       "tape": "404",

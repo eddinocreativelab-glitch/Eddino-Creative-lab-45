@@ -80,8 +80,8 @@
 
   /* ---------- old links (#/about ...) from the previous site ---------- */
   (function () {
-    var m = location.hash.match(/^#\/(about|services|contact|presentation|blog)\/?$/);
-    if (m) location.replace(ROOT + pageUrl({ about: "about", services: "services", contact: "contact", presentation: "work", blog: "blog" }[m[1]]));
+    var m = location.hash.match(/^#\/(about|services|approach|contact|presentation|blog)\/?$/);
+    if (m) location.replace(ROOT + pageUrl({ about: "about", services: "approach", approach: "approach", contact: "contact", presentation: "work", blog: "blog" }[m[1]]));
   })();
 
   /* ---------- settings from config.js ---------- */
@@ -612,11 +612,11 @@
         if (f._gotcha && f._gotcha.value) return;
         var picked = Array.prototype.map.call(needs ? needs.querySelectorAll("input:checked") : [], function (i) { return C.en.contact.needsList[+i.value]; });
         var email = f.email.value.trim(), data = new FormData();
-        data.append("name", f.name.value.trim()); data.append("email", email); data.append("company", f.company ? f.company.value.trim() : "");
-        data.append("services", picked.join(", ") || "-"); data.append("message", f.message.value.trim());
+        data.append("name", f.name.value.trim()); data.append("email", email); data.append("website", f.company ? f.company.value.trim() : "");
+        data.append("goal", picked.join(", ") || "-"); data.append("message", f.message.value.trim());
         data.append("language", lang() === "fr" ? "French" : "English");
         data.append("_replyto", email);
-        data.append("_subject", "New project request from " + f.name.value.trim() + (picked.length ? " (" + picked.join(", ") + ")" : ""));
+        data.append("_subject", "New audit request from " + f.name.value.trim() + (picked.length ? " (" + picked.join(", ") + ")" : ""));
         form.setAttribute("data-sending", "1"); clearTimeout(timer);
         setButton("contact.sending", true); setNote("", false);
         fetch(CFG.formspree || "https://formspree.io/f/xkjjvdwp", { method: "POST", headers: { Accept: "application/json" }, body: data })
@@ -764,6 +764,7 @@
   // addresses so they keep working after a smooth page change
   each(".nav a[href], .footer a[href]", function (a) { var h = a.getAttribute("href"); if (h && !/^(mailto:|https?:|#)/.test(h)) a.setAttribute("href", a.href); });
   each(".nav img, .footer img", function (img) { img.setAttribute("src", img.src); });
+  each('link[rel~="icon"], link[rel="apple-touch-icon"]', function (l) { l.setAttribute("href", l.href); }); // tab icons too
   applyConfig(D);
   applyText(D);
   H.classList.remove("i18n-wait");

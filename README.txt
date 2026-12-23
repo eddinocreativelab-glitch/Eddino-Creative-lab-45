@@ -8,8 +8,19 @@ inside the folder). The EN / FR switch and the light / dark switch are in the to
 bar. Visitors whose browser is in French get the French version automatically,
 and the site remembers their choices.
 
-WHAT THIS VERSION IS
---------------------
+WHAT THE SITE SAYS
+------------------
+Eddino Creative Lab is presented as a digital studio for creative direction,
+online presence management and e-commerce: one team that sets the creative
+direction, creates the content, manages social media and ads, and improves the
+website or e-shop. The offer is shown as growth goals (be seen, a memorable
+image, trust and community, sales, ads, loyalty) instead of a list of separate
+services, and every page leads to one action: get a free audit.
+AI is only mentioned once, in the questions ("Do you use AI? Sometimes, as a
+tool..."). The brand film is presented as made by hand.
+
+WHAT THE DESIGN IS
+------------------
 The look and the animations of the previous site, rebuilt so it runs smoothly:
   - Same style: glass cards, DM Serif + Poppins, tape labels, blobs, the cursor
     with "Eddino Martino", tilt on cards, magnetic buttons, water ripples on
@@ -18,9 +29,6 @@ The look and the animations of the previous site, rebuilt so it runs smoothly:
   - Same 3D: the purple "e" logo (moves to a different place on each page,
     reacts to the mouse, bounces when clicked), the 3D pencil, the 3D play
     button (spins on hover), the purple and gold spheres.
-  - Order of the offer: video editing first, then motion design and 3D, brand
-    identity, websites, custom tools, and AI-generated content last.
-    The brand film is presented as handmade 3D and animation (not AI).
 
 Why it no longer lags:
   - The 3D models are 8 to 10 times lighter (logo 1.5 MB -> 92 KB,
@@ -37,11 +45,13 @@ Why it no longer lags:
 
 THE PAGES
 ---------
-index.html        Home (services, brand film, approach, what changes, brief lab,
-                  AI content, questions)
-services.html     Services (6 services you can open, 3 ways to work, process, FAQ)
-work.html         Work (brand film, frames from the film, what we make most,
-                  projects, request samples)
+index.html        Home (the reality online and our answer, growth goals, how it
+                  works, brand film, what changes, growth plan, questions)
+approach.html     Approach (the 4-step system, what you get every month, ways to
+                  work together, where we work, how we start, questions)
+services.html     Only sends old /services links to the Approach page
+work.html         Work (brand film, what we create and manage, frames from the
+                  film, projects, request examples)
 about.html        About (story, founder, values, note)
 contact.html      Contact (form, WhatsApp, email, next steps)
 blog/index.html   Blog list (address /blog/), articles in blog/posts/
@@ -50,7 +60,7 @@ privacy.html      Privacy page
 
 ADDRESSES WITHOUT .html
 -----------------------
-Online, pages have clean addresses: eddinocreativelab.com/about, /services,
+Online, pages have clean addresses: eddinocreativelab.com/about, /approach,
 /work, /contact, /blog/ and /blog/posts/article-name. Old addresses ending in
 .html still open and switch to the clean one.
 This works on GitHub Pages and Netlify by itself; .htaccess (Apache hosts such
@@ -60,8 +70,8 @@ When you open the site from the folder, the links add .html by themselves.
 WHERE TO CHANGE THINGS
 ----------------------
 All the text, English and French ......... content.js
-  Each page has its own block: "home", "services", "work", "about", "contact",
-  "blog", "lab" (the brief lab), "nav", "footer", "common".
+  Each page has its own block: "home", "approach", "work", "about", "contact",
+  "blog", "lab" (the growth plan on the home page), "nav", "footer", "common".
   Change the words between the double quotes only. Keep the quotes and commas.
   Small tags you may see in the text:
     <em>..</em>      purple italic words in titles
@@ -138,14 +148,14 @@ CONTACT FORM
 ------------
 Messages go to Formspree (form xkjjvdwp), the same as before, and arrive in the
 inbox linked to that Formspree account. Each message includes the name, email,
-brand, the services ticked, the message and the visitor's language.
+website or e-shop link, the goals ticked, the message and the visitor's language.
 Note: the form sends only when the site is online (not when opened from the folder).
 
 GOOGLE ANALYTICS
 ----------------
 The tag G-WNPLGX0RPK is on every page (same as the old site). It also records:
 start-a-project clicks, WhatsApp, email and social clicks, contact form messages
-("generate_lead"), brief lab use, language and theme switches, and sound turned
+("generate_lead"), growth plan use, language and theme switches, and sound turned
 on in the film.
 
 PUBLISHING
@@ -160,11 +170,16 @@ Google Search Console.
 TO REVIEW BEFORE PUBLISHING
 ---------------------------
 Some text was written for the studio and should be checked by Eddino:
-  - The founder note (content.js > about > note) - it speaks in your name.
+  - Ads: the site says you can create and run Meta and TikTok campaigns
+    (home > faq, approach > where). Keep it only if you offer ad management.
+  - Timings: "your plan within a few days", "first content within one to two
+    weeks" (home > faq) and "Launch or rebrand ... ready in a few weeks"
+    (approach > ways).
+  - The free audit: every button offers one. Make sure you can answer the
+    requests that come in.
   - "So far: dozens of brands and creators, thousands of projects delivered"
     (home > change > facts, and about > body) - keep only if it is accurate.
-  - FAQ answers about ownership of files, delivery times and working abroad.
-  - "Three ways to work with us" (services > ways): matches how you sell?
+  - The founder note (content.js > about > note) - it speaks in your name, and
+    calls you a creative director (about > lead).
   - The 3 blog articles (blog/posts/).
-  - The privacy page (content.js > privacy).
   - Add real client projects to the Work page when you can (see above).
