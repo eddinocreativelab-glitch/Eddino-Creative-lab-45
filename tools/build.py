@@ -26,9 +26,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 PARTIALS = ROOT / "tools" / "partials"
-PAGES = ["index.html", "services.html", "work.html", "about.html",
+PAGES = ["index.html", "approach.html", "work.html", "about.html",
          "contact.html", "blog/index.html", "privacy.html", "404.html"]
-SITEMAP_PAGES = ["index.html", "services.html", "work.html", "about.html",
+SITEMAP_PAGES = ["index.html", "approach.html", "work.html", "about.html",
                  "contact.html", "blog/index.html"]
 ARROW = ('<svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" '
          'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>')

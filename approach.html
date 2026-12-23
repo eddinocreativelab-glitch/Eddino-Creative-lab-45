@@ -1,0 +1,326 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <!-- @head -->
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f2efeb">
+    <meta name="author" content="Eddino Martino">
+    <link rel="icon" href="assets/img/mark.svg" type="image/svg+xml">
+    <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+    <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+    <link rel="stylesheet" href="assets/css/site.css">
+    <script>
+      /* Language (saved choice, ?lang=fr, or the browser language) and light / dark mode, before the page shows */
+      (function (d) {
+        var h = d.documentElement, l = null, t = null;
+        try { l = localStorage.getItem("eddino-lang"); t = localStorage.getItem("eddino-theme-v2"); } catch (e) {}
+        var q = location.search.match(/[?&]lang=(en|fr)/);
+        if (q) l = q[1];
+        if (l !== "en" && l !== "fr") l = (navigator.language || "").toLowerCase().indexOf("fr") === 0 ? "fr" : "en";
+        h.lang = l;
+        h.setAttribute("data-theme", t === "dark" ? "dark" : "light");
+        h.className += " js";
+        /* Load the main fonts early (online only: browsers refuse this when the page is opened from a folder) */
+        if (/^https?:$/.test(location.protocol)) ["bricolage-display", "dm-serif-display-normal", "poppins-400"].forEach(function (f) {
+          var k = d.createElement("link"); k.rel = "preload"; k.as = "font"; k.type = "font/woff2"; k.crossOrigin = "anonymous";
+          k.href = "assets/fonts/" + f + ".woff2"; d.head.appendChild(k);
+        });
+        if (l !== "en") {
+          h.className += " i18n-wait";
+          setTimeout(function () { h.classList.remove("i18n-wait"); }, 1500);
+        }
+      })(document);
+    </script>
+    <!-- ga --><!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-WNPLGX0RPK"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-WNPLGX0RPK');
+    </script><!-- /ga -->
+    <!-- /@head -->
+    <title data-i18n="meta.approach.title">Our approach | Eddino Creative Lab</title>
+    <meta name="description" data-i18n-attr="content:meta.approach.description" content="One team for your whole online presence: creative direction, content, social media management, ads, websites and e-shops, run as one plan, month after month.">
+    <link rel="canonical" href="https://www.eddinocreativelab.com/approach">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Eddino Creative Lab">
+    <meta property="og:title" data-i18n-attr="content:meta.approach.title" content="Our approach | Eddino Creative Lab">
+    <meta property="og:description" data-i18n-attr="content:meta.approach.description" content="One team for your whole online presence: creative direction, content, social media management, ads, websites and e-shops, run as one plan, month after month.">
+    <meta property="og:url" content="https://www.eddinocreativelab.com/approach">
+    <meta property="og:image" content="https://www.eddinocreativelab.com/assets/img/og-image.jpg">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
+  </head>
+  <body data-page="approach">
+    <!-- @header -->
+    <a class="skip-link" href="#main" data-i18n="nav.skip">Skip to content</a>
+    <div class="bg-blobs" aria-hidden="true"><span class="b1"></span><span class="b2"></span><span class="b3"></span></div>
+    <canvas id="water" aria-hidden="true"></canvas>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <div class="cursor" aria-hidden="true"><i class="cursor-ring"></i><i class="cursor-dot"></i><span class="cursor-label">Eddino Martino</span></div>
+    <header class="nav glass" id="nav">
+      <a href="./" class="brand" data-magnetic data-i18n-attr="aria-label:nav.homeLabel" aria-label="Eddino Creative Lab, home page">
+        <img src="assets/img/mark.svg" alt="" width="34" height="34">
+        <span class="brand-text">Eddino <em>Creative Lab</em></span>
+      </a>
+      <nav class="nav-links" data-i18n-attr="aria-label:nav.main" aria-label="Main menu">
+        <span class="nav-pill" aria-hidden="true"></span>
+        <a href="./" data-route="home" data-i18n="nav.home">Home</a>
+        <a href="about" data-route="about" data-i18n="nav.about">About</a>
+        <a href="approach" data-route="approach" data-i18n="nav.approach">Approach</a>
+        <a href="work" data-route="work" data-i18n="nav.work">Work</a>
+        <a href="blog/" data-route="blog" data-i18n="nav.blog">Blog</a>
+        <a href="contact" data-route="contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="nav-tools">
+        <a class="nav-cta" href="contact" data-i18n="nav.cta">Free audit</a>
+        <div class="lang-switch" role="group" data-i18n-attr="aria-label:nav.lang" aria-label="Language">
+          <button type="button" data-lang="en" lang="en" aria-pressed="true">EN</button>
+          <span aria-hidden="true">/</span>
+          <button type="button" data-lang="fr" lang="fr" aria-pressed="false">FR</button>
+        </div>
+        <button class="theme-toggle" type="button" aria-pressed="false" data-i18n-attr="aria-label:nav.theme" aria-label="Toggle dark mode">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+        </button>
+      </div>
+    </header>
+    <!-- /@header -->
+
+    <main id="main" class="view" tabindex="-1">
+      <header class="page-head">
+        <span class="tape" data-reveal data-i18n="approach.tape">Our approach</span>
+        <h1 class="display" data-split data-i18n="approach.title">One team for your <em>whole online presence</em>.</h1>
+        <p class="lead" data-reveal data-delay="0.1" data-i18n="approach.lead">Creative direction, content, management and e-commerce work as one. Every month we learn what works for your brand, and do more of it.</p>
+      </header>
+
+      <section class="section">
+        <div class="section-head" data-reveal>
+          <span class="tape" data-i18n="approach.system.tape">The system</span>
+          <h2 class="display" data-i18n="approach.system.title">Four steps, <em>one loop</em>.</h2>
+        </div>
+        <div class="loop">
+          <article class="loop-part glass tone-gold" data-tilt="4" data-reveal data-delay="0.00">
+            <div class="loop-top"><span class="loop-num" aria-hidden="true">01</span><div class="icon-bubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20.5 20.5L16 16"/></svg></div></div>
+            <h3 class="display" data-i18n="approach.system.parts.0.name">Plan</h3>
+            <p data-i18n="approach.system.parts.0.text">We audit your presence, study your audience and your competitors, and build a monthly plan and content calendar.</p>
+            <ul class="goal-inc"><li data-i18n="approach.system.parts.0.items.0">Presence audit</li><li data-i18n="approach.system.parts.0.items.1">Audience and competitors</li><li data-i18n="approach.system.parts.0.items.2">Content calendar</li></ul>
+          </article>
+          <article class="loop-part glass tone-purple" data-tilt="4" data-reveal data-delay="0.08">
+            <div class="loop-top"><span class="loop-num" aria-hidden="true">02</span><div class="icon-bubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="5" width="15" height="14" rx="3"/><path d="M17 10l5-3v10l-5-3z"/></svg></div></div>
+            <h3 class="display" data-i18n="approach.system.parts.1.name">Create</h3>
+            <p data-i18n="approach.system.parts.1.text">Creative direction, video, visuals, motion design and brand identity, all made in one studio, in your style.</p>
+            <ul class="goal-inc"><li data-i18n="approach.system.parts.1.items.0">Creative direction</li><li data-i18n="approach.system.parts.1.items.1">Video and motion design</li><li data-i18n="approach.system.parts.1.items.2">Visuals and identity</li></ul>
+          </article>
+          <article class="loop-part glass tone-teal" data-tilt="4" data-reveal data-delay="0.16">
+            <div class="loop-top"><span class="loop-num" aria-hidden="true">03</span><div class="icon-bubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></div></div>
+            <h3 class="display" data-i18n="approach.system.parts.2.name">Manage</h3>
+            <p data-i18n="approach.system.parts.2.text">We publish, answer comments and messages, and run your ad campaigns, every week.</p>
+            <ul class="goal-inc"><li data-i18n="approach.system.parts.2.items.0">Social media management</li><li data-i18n="approach.system.parts.2.items.1">Community management</li><li data-i18n="approach.system.parts.2.items.2">Ad campaigns</li></ul>
+          </article>
+          <article class="loop-part glass tone-gold" data-tilt="4" data-reveal data-delay="0.24">
+            <div class="loop-top"><span class="loop-num" aria-hidden="true">04</span><div class="icon-bubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3v18h18"/><path d="M7 15v2M11 11v6M15 13v4M19 7v10"/></svg></div></div>
+            <h3 class="display" data-i18n="approach.system.parts.3.name">Grow</h3>
+            <p data-i18n="approach.system.parts.3.text">We improve your website and e-shop, read the numbers and decide the next steps with you.</p>
+            <ul class="goal-inc"><li data-i18n="approach.system.parts.3.items.0">Website and e-shop</li><li data-i18n="approach.system.parts.3.items.1">Monthly report</li><li data-i18n="approach.system.parts.3.items.2">Next steps</li></ul>
+          </article>
+        </div>
+        <p class="loop-note" data-reveal><svg class="loop-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 12a8 8 0 1 1-2.34-5.66"/><path d="M20 4v4.5h-4.5"/></svg><span data-i18n="approach.system.loop">Every month, the loop starts again, a little smarter.</span></p>
+      </section>
+
+      <section class="section">
+        <div class="glass monthly" data-reveal>
+          <div class="monthly-head">
+            <span class="tape small" data-i18n="approach.monthly.tape">Every month</span>
+            <h2 class="display" data-i18n="approach.monthly.title">What you get <em>every month</em>.</h2>
+            <p class="monthly-note" data-i18n="approach.monthly.note">The exact mix depends on your goal and your channels, and we adjust it every month.</p>
+            <a class="btn" href="contact" data-magnetic><span data-i18n="common.start">Get a free audit</span> <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+          <ul class="checklist">
+            <li data-reveal data-delay="0.00"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span data-i18n="approach.monthly.list.0">A monthly strategy and content calendar</span></li>
+            <li data-reveal data-delay="0.05"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span data-i18n="approach.monthly.list.1">Creative direction for every campaign and shoot</span></li>
+            <li data-reveal data-delay="0.10"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span data-i18n="approach.monthly.list.2">Posts, stories and short videos, published for you</span></li>
+            <li data-reveal data-delay="0.15"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span data-i18n="approach.monthly.list.3">Replies to comments and messages</span></li>
+            <li data-reveal data-delay="0.20"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span data-i18n="approach.monthly.list.4">Ad campaigns and updates to your website or e-shop</span></li>
+            <li data-reveal data-delay="0.25"><span class="check"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><span data-i18n="approach.monthly.list.5">A report with numbers, lessons and next steps</span></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head" data-reveal>
+          <span class="tape" data-i18n="approach.waysTape">Ways to work with us</span>
+          <h2 class="display" data-i18n="approach.waysTitle">Start where it makes <em>sense for you</em>.</h2>
+        </div>
+        <div class="grid-3">
+          <article class="card glass tone-purple" data-tilt="5" data-reveal data-delay="0.00">
+            <div class="card-top"><div class="icon-bubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0 1 13 0"/><circle cx="17" cy="9" r="2.5"/><path d="M16 14.5a5.5 5.5 0 0 1 6 5.5"/></svg></div></div>
+            <h3 data-i18n="approach.ways.0.title">Online presence</h3>
+            <p data-i18n="approach.ways.0.text">Your social media managed every month: creative direction, content, publishing and community, for brands that want to be seen and remembered.</p>
+          </article>
+          <article class="card glass tone-gold" data-tilt="5" data-reveal data-delay="0.10">
+            <div class="card-top"><div class="icon-bubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h3l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1l1.7-6.8H6.4"/></svg></div></div>
+            <h3 data-i18n="approach.ways.1.title">E-commerce growth</h3>
+            <p data-i18n="approach.ways.1.text">For online stores: product content, ads, product pages and e-shop improvements, run as one plan to sell more.</p>
+          </article>
+          <article class="card glass tone-teal" data-tilt="5" data-reveal data-delay="0.20">
+            <div class="card-top"><div class="icon-bubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c-1.5 1.3-2 4-2 4s2.7-.5 4-2"/><path d="M9 15l-2-2c1-4 4.5-9.5 13-10-.5 8.5-6 12-10 13z"/><circle cx="15" cy="9" r="1.6"/></svg></div></div>
+            <h3 data-i18n="approach.ways.2.title">Launch or rebrand</h3>
+            <p data-i18n="approach.ways.2.text">A new brand, website, e-shop or product: creative direction, identity, pages and launch content, ready in a few weeks.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="section-head" data-reveal>
+          <span class="tape" data-i18n="approach.where.tape">Where we work</span>
+          <h2 class="display" data-i18n="approach.where.title">Everywhere your customers <em>find you</em>.</h2>
+          <p class="lead" data-i18n="approach.where.text">We manage the places where your brand is seen, compared and chosen.</p>
+        </div>
+        <div class="grid-3">
+          <article class="card glass tone-gold" data-tilt="5" data-reveal data-delay="0.00">
+            <div class="card-top"><div class="icon-bubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="18" cy="5" r="2.5"/><circle cx="6" cy="12" r="2.5"/><circle cx="18" cy="19" r="2.5"/><path d="M8.2 10.8l7.6-4.4M8.2 13.2l7.6 4.4"/></svg></div></div>
+            <h3 data-i18n="approach.where.items.0.title">Social media</h3>
+            <p data-i18n="approach.where.items.0.text">Instagram, TikTok, Facebook, LinkedIn and YouTube: planned, published and answered.</p>
+          </article>
+          <article class="card glass tone-purple" data-tilt="5" data-reveal data-delay="0.08">
+            <div class="card-top"><div class="icon-bubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 10v4a1 1 0 0 0 1 1h3l6 4V5L7 9H4a1 1 0 0 0-1 1z"/><path d="M17 8.5a5 5 0 0 1 0 7M7 15l1.5 5h2.5l-1.5-5"/></svg></div></div>
+            <h3 data-i18n="approach.where.items.1.title">Ads</h3>
+            <p data-i18n="approach.where.items.1.text">Meta, TikTok and Google campaigns, with creatives made for each platform.</p>
+          </article>
+          <article class="card glass tone-teal" data-tilt="5" data-reveal data-delay="0.16">
+            <div class="card-top"><div class="icon-bubble"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M2.5 3.5h3l2.4 11.2a1.5 1.5 0 0 0 1.5 1.2h8.4a1.5 1.5 0 0 0 1.5-1.1l1.7-6.8H6.4"/></svg></div></div>
+            <h3 data-i18n="approach.where.items.2.title">Website and e-shop</h3>
+            <p data-i18n="approach.where.items.2.text">Shopify, WooCommerce or a custom site: pages that load fast, explain clearly and sell.</p>
+          </article>
+        </div>
+      </section>
+      <section class="section">
+        <div class="section-head" data-reveal>
+          <span class="tape" data-i18n="approach.processTape">How we start</span>
+          <h2 class="display" data-i18n="approach.processTitle">From free audit to <em>first results</em>.</h2>
+        </div>
+        <div class="grid-4">
+          <article class="card glass step-card" data-tilt="5" data-reveal data-delay="0.00">
+            <span class="step-big" aria-hidden="true">01</span>
+            <h3 data-i18n="home.how.steps.0.name">Free audit</h3>
+            <p data-i18n="home.how.steps.0.text">We look at your social media, your website or e-shop, your ads and your numbers.</p>
+          </article>
+          <article class="card glass step-card" data-tilt="5" data-reveal data-delay="0.08">
+            <span class="step-big" aria-hidden="true">02</span>
+            <h3 data-i18n="home.how.steps.1.name">Plan</h3>
+            <p data-i18n="home.how.steps.1.text">A creative direction, a strategy and a content calendar for the next 30 days, built around your goal.</p>
+          </article>
+          <article class="card glass step-card" data-tilt="5" data-reveal data-delay="0.16">
+            <span class="step-big" aria-hidden="true">03</span>
+            <h3 data-i18n="home.how.steps.2.name">Create and manage</h3>
+            <p data-i18n="home.how.steps.2.text">We create the content, publish it, answer your community and run your campaigns.</p>
+          </article>
+          <article class="card glass step-card" data-tilt="5" data-reveal data-delay="0.24">
+            <span class="step-big" aria-hidden="true">04</span>
+            <h3 data-i18n="home.how.steps.3.name">Measure and improve</h3>
+            <p data-i18n="home.how.steps.3.text">A monthly report: what worked, what didn't, and what we do next.</p>
+          </article>
+        </div>
+      </section>
+
+
+      <section class="section faq-section">
+        <div class="section-head" data-reveal>
+          <span class="tape" data-i18n="home.faq.tape">Questions</span>
+          <h2 class="display" data-i18n="home.faq.title">Questions brands <em>ask us</em>.</h2>
+        </div>
+        <div class="faq">
+          <details class="faq-item glass" data-reveal data-delay="0.00">
+            <summary><span data-i18n="home.faq.items.0.q">What does managing our online presence include?</span><span class="svc-plus" aria-hidden="true"></span></summary>
+            <p data-i18n="home.faq.items.0.a">Everything that keeps your brand visible and active online: strategy, content creation, publishing on your social media, replies to comments and messages, ad campaigns, and updates to your website or e-shop. We adapt the mix to your goals and your budget.</p>
+          </details>
+          <details class="faq-item glass" data-reveal data-delay="0.05">
+            <summary><span data-i18n="home.faq.items.1.q">What is creative direction, and do we need it?</span><span class="svc-plus" aria-hidden="true"></span></summary>
+            <p data-i18n="home.faq.items.1.a">Creative direction is the guiding idea behind everything your brand shows: the look, the tone, the colours, the way your products are filmed and photographed. With it, every post, ad and page feels like the same brand, which makes you recognisable and trusted. We set it up with you at the start, then keep every piece consistent.</p>
+          </details>
+          <details class="faq-item glass" data-reveal data-delay="0.10">
+            <summary><span data-i18n="home.faq.items.2.q">Do you work with e-commerce brands?</span><span class="svc-plus" aria-hidden="true"></span></summary>
+            <p data-i18n="home.faq.items.2.a">Yes. We help online stores on Shopify, WooCommerce or their own site with product content, ads, product pages and the e-shop itself. We also work with service businesses, creators and local brands that want a stronger presence online.</p>
+          </details>
+          <details class="faq-item glass" data-reveal data-delay="0.15">
+            <summary><span data-i18n="home.faq.items.3.q">Do you manage the ads too?</span><span class="svc-plus" aria-hidden="true"></span></summary>
+            <p data-i18n="home.faq.items.3.a">Yes. We can create and run your Meta and TikTok campaigns, or work hand in hand with your media buyer if you already have one. The ad accounts stay in your name.</p>
+          </details>
+          <details class="faq-item glass" data-reveal data-delay="0.20">
+            <summary><span data-i18n="home.faq.items.4.q">How fast can we start?</span><span class="svc-plus" aria-hidden="true"></span></summary>
+            <p data-i18n="home.faq.items.4.a">After the free audit, you receive your plan within a few days. The first content usually goes live within one to two weeks, depending on what we need from you (access, products, brand files).</p>
+          </details>
+          <details class="faq-item glass" data-reveal data-delay="0.25">
+            <summary><span data-i18n="home.faq.items.5.q">How much does it cost?</span><span class="svc-plus" aria-hidden="true"></span></summary>
+            <p data-i18n="home.faq.items.5.a">It depends on your channels and the amount of content you need. We work with monthly plans or one-off projects (a launch, a website, an e-shop), and you get a clear quote after the free audit, with no commitment.</p>
+          </details>
+          <details class="faq-item glass" data-reveal data-delay="0.30">
+            <summary><span data-i18n="home.faq.items.6.q">Do you use AI?</span><span class="svc-plus" aria-hidden="true"></span></summary>
+            <p data-i18n="home.faq.items.6.a">Sometimes, as a tool to work faster, never instead of people. Creative direction, writing, editing and the final look are done by our team, and our brand film is made entirely by hand.</p>
+          </details>
+          <details class="faq-item glass" data-reveal data-delay="0.35">
+            <summary><span data-i18n="home.faq.items.7.q">Do you work with brands outside Madagascar?</span><span class="svc-plus" aria-hidden="true"></span></summary>
+            <p data-i18n="home.faq.items.7.a">Yes. We're based in Madagascar and work with brands worldwide, fully online, in English and French.</p>
+          </details>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="cta glass" data-tilt="3" data-reveal>
+          <div class="cta-copy">
+            <h2 class="display" data-i18n="home.ctaTitle">Ready to grow your <em>brand online</em>?</h2>
+            <a class="btn" href="contact" data-magnetic><span data-i18n="home.ctaButton">Get a free audit</span> <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- @footer -->
+    <footer class="footer glass">
+      <div class="footer-col">
+        <span data-i18n="footer.rights">© 2026 Eddino Creative Lab. All rights reserved.</span>
+        <span class="footer-mark" data-i18n="footer.mark">Your brand online, managed to sell.</span>
+        <a class="footer-privacy" href="privacy" data-i18n="footer.privacy">Privacy</a>
+      </div>
+      <nav class="footer-col" data-i18n-attr="aria-label:footer.explore" aria-label="Explore">
+        <span class="footer-label" data-i18n="footer.explore">Explore</span>
+        <a href="about" data-i18n="nav.about">About</a>
+        <a href="approach" data-i18n="nav.approach">Approach</a>
+        <a href="work" data-i18n="nav.work">Work</a>
+        <a href="blog/" data-i18n="nav.blog">Blog</a>
+        <a href="contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+      <div class="footer-col">
+        <span class="footer-label" data-i18n="footer.studio">Studio</span>
+        <span data-i18n="footer.studioText">A digital studio for creative direction, online presence and e-commerce. Based in Madagascar, working worldwide in English and French.</span>
+        <a href="mailto:contact@eddinocreativelab.com" data-mail data-mail-text>contact@eddinocreativelab.com</a>
+        <a href="https://wa.me/261340222673" data-wa target="_blank" rel="noopener">WhatsApp <span data-wa-text>+261 34 02 226 73</span></a>
+      </div>
+      <div class="footer-col">
+        <span class="footer-label" data-i18n="footer.follow">Follow us</span>
+        <div class="socials">
+          <a href="https://www.instagram.com/eddinocreativelab" data-social="instagram" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M7.5 2h9A5.5 5.5 0 0 1 22 7.5v9a5.5 5.5 0 0 1-5.5 5.5h-9A5.5 5.5 0 0 1 2 16.5v-9A5.5 5.5 0 0 1 7.5 2zM12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 2a3 3 0 1 1 0 6 3 3 0 0 1 0-6zm5.3-3.6a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4z"/></svg>
+          </a>
+          <a href="https://www.facebook.com/share/1HWiMgXNT6/" data-social="facebook" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M12 1a11 11 0 0 0-1.7 21.9v-7.7H7.5V12h2.8V9.6c0-2.8 1.6-4.3 4.2-4.3 1.2 0 2.5.2 2.5.2v2.8h-1.4c-1.4 0-1.8.9-1.8 1.8V12h3.1l-.5 3.2h-2.6v7.7A11 11 0 0 0 12 1z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/company/eddinocreativelab/" data-social="linkedin" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M3 1h18a2 2 0 0 1 2 2v18a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2zM4 9v11h3.6V9H4zm1.8-5.6a2.1 2.1 0 1 0 0 4.2 2.1 2.1 0 0 0 0-4.2zM9.5 9v11h3.6v-5.8c0-1.5.3-3 2.2-3s1.9 1.8 1.9 3.1V20h3.6v-6.4c0-3.2-.7-5.6-4.4-5.6-1.8 0-3 1-3.5 1.9V9H9.5z"/></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+    <!-- /@footer -->
+    <!-- @scripts -->
+    <script src="config.js"></script>
+    <script src="content.js"></script>
+    <script src="blog/posts.js"></script>
+    <script src="assets/js/site.js"></script>
+    <!-- /@scripts -->
+  </body>
+</html>

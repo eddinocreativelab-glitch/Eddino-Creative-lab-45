@@ -19,20 +19,20 @@ window.EDDINO_BLOG_POSTS = [
     }
   },
   {
-    "file": "blog/posts/ai-wont-make-your-brand-stand-out",
+    "file": "blog/posts/creative-direction-makes-the-difference",
     "date": "2026-12-07",
     "minutes": 2,
     "title": {
-      "en": "AI won't make your brand stand out. Direction will.",
-      "fr": "L'IA ne fera pas ressortir votre marque. La direction, si."
+      "en": "Anyone can make content now. Creative direction is what sets you apart.",
+      "fr": "Tout le monde peut créer du contenu. La direction créative fait la différence."
     },
     "description": {
-      "en": "Generative AI made content cheap and fast. That's also why so many brands are starting to look the same. Here is what makes the difference now.",
-      "fr": "L'IA générative a rendu les contenus rapides et bon marché. C'est aussi pour cela que tant de marques commencent à se ressembler. Voici ce qui fait la différence aujourd'hui."
+      "en": "Content has never been cheaper or faster to make. That's also why so many brands are starting to look the same. Here is what makes the difference now.",
+      "fr": "Créer du contenu n'a jamais été aussi rapide ni aussi bon marché. C'est aussi pour cela que tant de marques commencent à se ressembler. Voici ce qui fait la différence aujourd'hui."
     },
     "category": {
-      "en": "AI",
-      "fr": "IA"
+      "en": "Creative direction",
+      "fr": "Direction créative"
     }
   },
   {
@@ -44,8 +44,8 @@ window.EDDINO_BLOG_POSTS = [
       "fr": "Du contenu chaque semaine sans perdre votre marque"
     },
     "description": {
-      "en": "The more content a brand makes, the easier it is to lose its identity. How a simple system keeps every post recognisably yours, and where AI fits in.",
-      "fr": "Plus une marque produit de contenus, plus elle risque de perdre son identité. Comment un système simple garde chaque publication fidèle à votre marque, et quelle place pour l'IA."
+      "en": "The more content a brand makes, the easier it is to lose its identity. How a simple system keeps every post recognisably yours, and which tools really help.",
+      "fr": "Plus une marque produit de contenus, plus elle risque de perdre son identité. Comment un système simple garde chaque publication fidèle à votre marque, et quels outils aident vraiment."
     },
     "category": {
       "en": "Brand",
